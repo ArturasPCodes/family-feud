@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10172b" />
+    <title>Family Feud Host</title>
+    <script type="module" src="/src/host.ts"></script>
+  </head>
+  <body>
+    <main class="game-shell host-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Family Feud Night public board">
+          <span class="brand-mark" aria-hidden="true">F!</span>
+          <span>FAMILY <strong>FEUD</strong></span>
+        </a>
+        <div class="game-status" id="connection-status" data-status="connecting" role="status" aria-live="polite">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="connection-label">CONNECTING...</span>
+        </div>
+        <span class="board-label">HOST CONTROLS</span>
+      </header>
+
+      <p class="connection-message" id="connection-message" role="alert" hidden></p>
+
+      <section class="round-heading" aria-labelledby="question">
+        <div class="round-label"><span id="round-number">ROUND --</span><span class="round-rule"></span><span id="round-category">WAITING</span></div>
+        <h1 id="question">Waiting for the game server</h1>
+        <p>Use this private screen to reveal correct answers to the public board.</p>
+      </section>
+
+      <section class="host-layout" aria-label="Host game controls">
+        <div class="host-panel">
+          <div class="host-panel-heading">
+            <div>
+              <span class="host-panel-kicker">PRIVATE ANSWER KEY</span>
+              <h2>Tap the answer the team guessed</h2>
+              <p class="host-answer-hint">Green means revealed. Undo also corrects the awarded team score.</p>
+            </div>
+            <span class="host-count" id="host-answer-count">0 / 0</span>
+          </div>
+          <div class="host-answer-list" id="host-answer-list" role="list" aria-live="polite">
+            <p class="host-waiting">The answer key appears after the host connects.</p>
+          </div>
+        </div>
+
+        <aside class="host-sidebar">
+          <section class="host-panel host-misses" aria-label="Misses">
+            <div class="host-panel-heading">
+              <h2>Misses</h2>
+              <span class="host-count"><span id="miss-count">0</span> / 3</span>
+            </div>
+            <div class="strike-marks">
+              <button type="button" class="strike" data-miss-level="1" data-host-control aria-label="Set one miss">×</button>
+              <button type="button" class="strike" data-miss-level="2" data-host-control aria-label="Set two misses">×</button>
+              <button type="button" class="strike" data-miss-level="3" data-host-control aria-label="Set three misses">×</button>
+            </div>
+          </section>
+
+          <section class="host-panel host-teams" aria-label="Teams and scores">
+            <h2>Teams</h2>
+            <div class="host-team host-team--blue">
+              <label for="team-one-name">TEAM ONE</label>
+              <input id="team-one-name" class="team-name host-team-name" value="The Bright Sparks" maxlength="24" data-host-control aria-label="Team one name" />
+              <div class="host-team-score"><span id="team-one-score">0</span><small>PTS</small></div>
+              <button class="award-button host-award" id="award-one" type="button" data-host-control disabled>
+                Award round points <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div class="host-team host-team--coral">
+              <label for="team-two-name">TEAM TWO</label>
+              <input id="team-two-name" class="team-name host-team-name" value="The Quick Thinkers" maxlength="24" data-host-control aria-label="Team two name" />
+              <div class="host-team-score"><span id="team-two-score">0</span><small>PTS</small></div>
+              <button class="award-button host-award" id="award-two" type="button" data-host-control disabled>
+                Award round points <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="host-panel host-round-settings" aria-label="Round settings">
+            <h2>Round settings</h2>
+            <label for="round-multiplier">POINTS MULTIPLIER</label>
+            <div class="host-multiplier-controls">
+              <button id="decrease-multiplier" class="multiplier-step" type="button" data-host-control aria-label="Decrease multiplier">−</button>
+              <output id="round-multiplier" aria-live="polite">1x</output>
+              <button id="increase-multiplier" class="multiplier-step" type="button" data-host-control aria-label="Increase multiplier">+</button>
+            </div>
+            <span class="host-setting-label">NEXT QUESTION ANSWER COUNT</span>
+            <div id="answer-count-dots" class="answer-count-dots" role="group" aria-label="Filter next question by exact answer count">
+              <button class="answer-count-dot" type="button" data-answer-count="4" data-host-control aria-pressed="false" aria-label="4 answers">4</button>
+              <button class="answer-count-dot" type="button" data-answer-count="5" data-host-control aria-pressed="false" aria-label="5 answers">5</button>
+              <button class="answer-count-dot" type="button" data-answer-count="6" data-host-control aria-pressed="false" aria-label="6 answers">6</button>
+              <button class="answer-count-dot" type="button" data-answer-count="7" data-host-control aria-pressed="false" aria-label="7 answers">7</button>
+              <button class="answer-count-dot" type="button" data-answer-count="8" data-host-control aria-pressed="false" aria-label="8 answers">8</button>
+            </div>
+            <p class="host-setting-hint">Click the selected dot again for any answer count.</p>
+            <p class="host-setting-hint" id="question-pool-status" aria-live="polite"></p>
+          </section>
+
+          <div class="host-game-actions">
+            <button class="text-button" id="undo-last-action" type="button" data-host-control disabled>Undo last action <span aria-hidden="true">↶</span></button>
+            <button class="text-button" id="change-question" type="button" data-host-control disabled>Change question <span aria-hidden="true">↻</span></button>
+            <button class="next-round" id="next-question" type="button" data-host-control disabled>Next round <span aria-hidden="true">→</span></button>
+            <button class="text-button" id="reset-round" type="button" data-host-control disabled>Reset question <span aria-hidden="true">↻</span></button>
+            <button class="text-button" id="new-game" type="button" data-host-control>New game <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="host-setting-hint">Change question keeps the same round number; Next round advances it.</p>
+
+          <details class="host-panel host-saved-games">
+            <summary>Previous games</summary>
+            <div class="host-saved-games-content">
+              <select id="previous-game-select" data-host-control aria-label="Select a previous game">
+                <option value="">No previous games saved</option>
+              </select>
+              <button class="next-round" id="load-saved-game" type="button" data-host-control disabled>
+                Load selected game <span aria-hidden="true">↗</span>
+              </button>
+              <p class="host-setting-hint">The current game is saved to this list when you start or load another game.</p>
+            </div>
+          </details>
+        </aside>
+      </section>
+
+      <footer class="game-footer">
+        <p><span class="keyboard-hint">HOST</span> This screen contains answers; keep it off the shared display.</p>
+        <a class="board-label board-link" href="/">Open public board ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

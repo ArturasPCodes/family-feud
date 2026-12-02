@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10172b" />
+    <title>Family Feud Night</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Family Feud Night home">
+          <span class="brand-mark" aria-hidden="true">F!</span>
+          <span>FAMILY <strong>FEUD</strong></span>
+        </a>
+        <div class="game-status" id="connection-status" data-status="connecting" role="status" aria-live="polite">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="connection-label">CONNECTING...</span>
+        </div>
+        <span class="board-label">PUBLIC BOARD</span>
+      </header>
+
+      <section class="scoreboard" aria-label="Team scores">
+        <article class="team-card team-card--blue">
+          <div class="team-heading">
+            <span class="team-indicator" aria-hidden="true"></span>
+            <span>TEAM ONE</span>
+          </div>
+          <span id="team-one-name" class="team-name">The Bright Sparks</span>
+          <div class="team-score" id="team-one-score" aria-live="polite">0</div>
+          <div class="team-score-caption">TOTAL POINTS</div>
+        </article>
+
+        <div class="versus" aria-label="versus">VS</div>
+
+        <article class="team-card team-card--coral">
+          <div class="team-heading">
+            <span class="team-indicator" aria-hidden="true"></span>
+            <span>TEAM TWO</span>
+          </div>
+          <span id="team-two-name" class="team-name">The Quick Thinkers</span>
+          <div class="team-score" id="team-two-score" aria-live="polite">0</div>
+          <div class="team-score-caption">TOTAL POINTS</div>
+        </article>
+      </section>
+
+      <section class="round-heading" aria-labelledby="question">
+        <div class="round-label"><span id="round-number">ROUND 01</span><span class="round-rule"></span><span id="round-category">THE EVERYDAY</span></div>
+        <h1 id="question">Name something people do<br class="desktop-break" /> before going to bed</h1>
+        <p>Watch the board as the host reveals each correct answer</p>
+      </section>
+
+      <section class="board-layout" aria-label="Answer board and round score">
+        <div class="answer-board" id="answer-board" role="list" aria-label="Survey answers"></div>
+        <aside class="round-total" aria-label="Round points">
+          <span class="total-label" id="round-points-label">ROUND POINTS (1X)</span>
+          <strong id="round-score" aria-live="polite">0</strong>
+          <span class="total-divider"></span>
+          <span class="total-detail"><span id="revealed-count">0</span> OF <span id="answer-count">6</span> ANSWERS</span>
+          <div class="strikes" aria-label="Misses">
+            <span class="strikes-label">MISSES</span>
+            <div class="strike-marks" id="strike-marks" aria-hidden="true">
+              <span class="strike"></span>
+              <span class="strike"></span>
+              <span class="strike"></span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <footer class="game-footer">
+        <p><span class="keyboard-hint">TIP</span> The host reveals correct answers from their device.</p>
+        <span class="board-label">LIVE GAME</span>
+      </footer>
+    </main>
+  </body>
+</html>

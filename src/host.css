@@ -1,0 +1,443 @@
+.host-shell {
+  width: min(1050px, calc(100% - 48px));
+}
+
+.host-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 16px;
+  align-items: start;
+}
+
+.host-panel {
+  border: 1px solid var(--panel-border);
+  border-radius: 13px;
+  padding: 18px;
+  background: linear-gradient(145deg, rgba(29, 40, 66, 0.96), rgba(23, 31, 52, 0.96));
+}
+
+.host-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.host-panel h2 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.host-panel-kicker {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.host-answer-hint {
+  margin: 5px 0 0;
+  color: #98a5bd;
+  font-size: 11px;
+}
+
+.host-count {
+  flex: 0 0 auto;
+  color: #aab3c9;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.host-answer-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.host-answer-row {
+  display: grid;
+  min-height: 53px;
+  grid-template-columns: 30px minmax(0, 1fr) 32px 86px;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(138, 158, 200, 0.19);
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: rgba(13, 22, 42, 0.58);
+  transition: opacity 150ms ease, border-color 150ms ease;
+}
+
+.host-answer-row.is-revealed {
+  border-color: rgba(114, 223, 176, 0.72);
+  background: linear-gradient(110deg, rgba(42, 91, 83, 0.54), rgba(13, 35, 44, 0.72));
+  box-shadow: inset 3px 0 0 #72dfb0, 0 0 16px rgba(114, 223, 176, 0.08);
+}
+
+.host-answer-row.is-revealed .answer-number {
+  border-color: rgba(114, 223, 176, 0.65);
+  background: rgba(114, 223, 176, 0.18);
+  color: #b6f4d8;
+}
+
+.host-answer-row.is-revealed .host-answer-text {
+  color: #d7f8e9;
+}
+
+.host-answer-text {
+  min-width: 0;
+  overflow: hidden;
+  color: #f4f6fb;
+  font-size: 13px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.host-reveal-button {
+  min-height: 34px;
+  border: 1px solid rgba(255, 209, 121, 0.35);
+  border-radius: 6px;
+  padding: 6px 9px;
+  background: rgba(255, 209, 121, 0.08);
+  color: #f8d99e;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.host-reveal-button:not(:disabled):hover {
+  background: rgba(255, 209, 121, 0.17);
+}
+
+.host-reveal-button:disabled {
+  border-color: rgba(114, 223, 176, 0.2);
+  background: rgba(114, 223, 176, 0.08);
+  color: #91dabb;
+  cursor: default;
+}
+
+.host-answer-row.is-revealed .host-reveal-button {
+  border-color: rgba(114, 223, 176, 0.45);
+  background: rgba(114, 223, 176, 0.14);
+  color: #a4e9c8;
+}
+
+.host-answer-row.is-revealed .host-reveal-button:hover {
+  border-color: rgba(255, 132, 123, 0.65);
+  background: rgba(255, 132, 123, 0.14);
+  color: #ffaaa3;
+}
+
+.host-waiting {
+  margin: 4px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.host-sidebar {
+  display: grid;
+  gap: 12px;
+}
+
+.host-sidebar > .host-panel {
+  padding: 15px;
+}
+
+.host-teams > h2 {
+  margin-bottom: 12px;
+}
+
+.host-team {
+  padding: 12px 0;
+  border-top: 1px solid rgba(147, 161, 197, 0.14);
+}
+
+.host-team > label {
+  color: #9da8c0;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.host-team--blue > label {
+  color: var(--blue);
+}
+
+.host-team--coral > label {
+  color: var(--coral);
+}
+
+.host-team-name {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+}
+
+.host-saved-games {
+  display: block;
+}
+
+.host-saved-games > summary {
+  color: #f4f6fb;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.host-saved-games[open] {
+  display: grid;
+}
+
+.host-saved-games-content {
+  display: grid;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.host-saved-games select {
+  width: 100%;
+  min-height: 38px;
+  border: 1px solid rgba(138, 158, 200, 0.3);
+  border-radius: 7px;
+  padding: 7px 9px;
+  background: #111a2e;
+  color: #f4f6fb;
+}
+
+.host-saved-games .next-round {
+  justify-content: center;
+}
+
+.host-team-score {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 4px;
+  color: #fff;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.host-team-score small {
+  color: #8e98b0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.host-award {
+  margin-top: 8px;
+}
+
+.host-misses .host-panel-heading {
+  margin-bottom: 10px;
+}
+
+.host-misses .strike-marks {
+  gap: 12px;
+  justify-content: flex-start;
+  margin: 0;
+}
+
+.host-misses .strike {
+  width: 52px;
+  height: 52px;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+.host-misses .strike:hover {
+  border-color: rgba(255, 132, 123, 0.7);
+}
+
+.host-round-settings {
+  display: grid;
+  gap: 8px;
+}
+
+.host-round-settings h2 {
+  margin-bottom: 4px;
+}
+
+.host-round-settings label,
+.host-round-settings .host-setting-label {
+  color: #9da8c0;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.host-multiplier-controls {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 42px;
+  gap: 8px;
+}
+
+.multiplier-step,
+.host-multiplier-controls output {
+  display: grid;
+  min-height: 38px;
+  place-items: center;
+  border: 1px solid rgba(138, 158, 200, 0.3);
+  border-radius: 7px;
+  background: #111a2e;
+  color: #f4f6fb;
+}
+
+.multiplier-step {
+  cursor: pointer;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.multiplier-step:not(:disabled):hover {
+  border-color: rgba(255, 209, 121, 0.7);
+  color: var(--gold);
+}
+
+.multiplier-step:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.host-multiplier-controls output {
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.answer-count-dots {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.answer-count-dot {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border: 1px solid rgba(138, 158, 200, 0.3);
+  border-radius: 50%;
+  background: #111a2e;
+  color: #c4cce0;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.answer-count-dot:hover,
+.answer-count-dot.is-selected {
+  border-color: var(--gold);
+  background: rgba(255, 209, 121, 0.16);
+  color: var(--gold);
+}
+
+.answer-count-dot:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.host-setting-hint {
+  margin: 0;
+  color: #98a5bd;
+  font-size: 10px;
+}
+
+.host-game-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.host-game-actions .next-round {
+  justify-content: center;
+}
+
+.host-game-actions [disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.connection-message {
+  margin: 16px 0 0;
+  border: 1px solid rgba(255, 132, 123, 0.35);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: rgba(255, 132, 123, 0.08);
+  color: #ffaaa3;
+  font-size: 12px;
+}
+
+.board-link {
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .host-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .host-sidebar {
+    order: -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .host-teams {
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 520px) {
+  .host-shell {
+    width: calc(100% - 24px);
+    padding-top: 18px;
+  }
+
+  .host-shell .game-status {
+    display: none;
+  }
+
+  .host-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .host-teams {
+    grid-row: auto;
+  }
+
+  .host-answer-row {
+    grid-template-columns: 27px minmax(0, 1fr) 28px 74px;
+    gap: 7px;
+    padding: 7px;
+  }
+
+  .host-answer-text {
+    font-size: 11px;
+  }
+
+  .host-reveal-button {
+    padding: 5px;
+    font-size: 9px;
+  }
+
+  .host-panel {
+    padding: 13px;
+  }
+
+  .game-footer p {
+    max-width: 65%;
+  }
+}

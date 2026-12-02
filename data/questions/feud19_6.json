@@ -1,0 +1,6092 @@
+[
+    {
+        "question": "Name something specific that has a long neck.",
+        "survey_score": 100,
+        "answers": [
+            {
+                "answer": "GIRAFFE",
+                "points": 78
+            },
+            {
+                "answer": "SWAN",
+                "points": 3
+            },
+            {
+                "answer": "OSTRICH",
+                "points": 10
+            },
+            {
+                "answer": "A GLASS",
+                "points": 2
+            },
+            {
+                "answer": "BOTTLE/BEER BOTTLE",
+                "points": 4
+            },
+            {
+                "answer": "CRANE",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something you'd hate to see when you blow your nose.",
+        "survey_score": 100,
+        "answers": [
+            {
+                "answer": "BLOOD",
+                "points": 75
+            },
+            {
+                "answer": "PIECES OF MY BRAIN",
+                "points": 2
+            },
+            {
+                "answer": "BOOGERS/GREEN SNOT",
+                "points": 17
+            },
+            {
+                "answer": "FOOD/A CARROT",
+                "points": 2
+            },
+            {
+                "answer": "A BUG",
+                "points": 2
+            },
+            {
+                "answer": "HOLE IN TISSUE",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: The grandchildren have a game where they try to guess how many ______s are on grandpa's face.",
+        "survey_score": 100,
+        "answers": [
+            {
+                "answer": "WRINKLES/LINES",
+                "points": 48
+            },
+            {
+                "answer": "CRUMBS",
+                "points": 2
+            },
+            {
+                "answer": "SPOTS/FRECKLES",
+                "points": 24
+            },
+            {
+                "answer": "ZITS",
+                "points": 2
+            },
+            {
+                "answer": "HAIRS/WHISKERS",
+                "points": 22
+            },
+            {
+                "answer": "WARTS",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "If a stripper called herself the Easter Bunny, name something she might use in her act.",
+        "survey_score": 100,
+        "answers": [
+            {
+                "answer": "BUNNY COSTUME",
+                "points": 39
+            },
+            {
+                "answer": "CANDY",
+                "points": 4
+            },
+            {
+                "answer": "EGG",
+                "points": 25
+            },
+            {
+                "answer": "A LIVE BUNNY",
+                "points": 2
+            },
+            {
+                "answer": "BIG OLE CARROT",
+                "points": 21
+            },
+            {
+                "answer": "A BASKET",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "If a guy brings his dog along on a date, name something it'd better not do.",
+        "survey_score": 100,
+        "answers": [
+            {
+                "answer": "BITE ME",
+                "points": 36
+            },
+            {
+                "answer": "PUKE",
+                "points": 4
+            },
+            {
+                "answer": "WHIZ/LAUNCH LOGS",
+                "points": 36
+            },
+            {
+                "answer": "LICK ME/MY BOOBS",
+                "points": 2
+            },
+            {
+                "answer": "BARK/GROWL",
+                "points": 18
+            },
+            {
+                "answer": "CHEW/MY SHOE",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something that should not be on your lap when you're driving.",
+        "survey_score": 100,
+        "answers": [
+            {
+                "answer": "BABY/CHILD",
+                "points": 25
+            },
+            {
+                "answer": "LOVER",
+                "points": 15
+            },
+            {
+                "answer": "DOG/PET",
+                "points": 21
+            },
+            {
+                "answer": "LAPTOP",
+                "points": 3
+            },
+            {
+                "answer": "FOOD/DRINK/COFFEE",
+                "points": 21
+            },
+            {
+                "answer": "CELL PHONE",
+                "points": 15
+            }
+        ]
+    },
+    {
+        "question": "Name a reason your man looks better with clothes than without.",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "HE'S A FATTY",
+                "points": 69
+            },
+            {
+                "answer": "HE'S OLD/WRINKLY",
+                "points": 3
+            },
+            {
+                "answer": "FLATTER'G OUTFITS",
+                "points": 11
+            },
+            {
+                "answer": "BAD TAN LINE/PALE",
+                "points": 2
+            },
+            {
+                "answer": "SKINNY/BIRD LEGS",
+                "points": 9
+            },
+            {
+                "answer": "FURRY/HAIRY BACK",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name something a doctor gives you that might actually make you feel worse.",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "A SHOT/MEDS",
+                "points": 68
+            },
+            {
+                "answer": "A LECTURE",
+                "points": 3
+            },
+            {
+                "answer": "AN ENEMA",
+                "points": 10
+            },
+            {
+                "answer": "A PROSTATE EXAM",
+                "points": 2
+            },
+            {
+                "answer": "THE BILL",
+                "points": 10
+            },
+            {
+                "answer": "DIAGNOSIS/THE CLAP",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something about your wife you'd never make fun of when she's around.",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "BODY/SUMO BUTT",
+                "points": 64
+            },
+            {
+                "answer": "CLEANING SKILLS",
+                "points": 3
+            },
+            {
+                "answer": "HER COOKING",
+                "points": 15
+            },
+            {
+                "answer": "CLOTHES/FEATHER BRA",
+                "points": 3
+            },
+            {
+                "answer": "HAIR/BOYISH 'DO",
+                "points": 11
+            },
+            {
+                "answer": "FACE/WONKY EYES",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something people don't want their doctor to give them.",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "A SHOT/MEDS",
+                "points": 49
+            },
+            {
+                "answer": "A BILL",
+                "points": 4
+            },
+            {
+                "answer": "BAD NEWS",
+                "points": 22
+            },
+            {
+                "answer": "ADVICE",
+                "points": 2
+            },
+            {
+                "answer": "AN ENEMA",
+                "points": 13
+            },
+            {
+                "answer": "EXAM/BUTT PROBE",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "A woman's warning to men: \"Do not kiss me if you've got\" what?",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "ILLNESS/THE HERPS",
+                "points": 48
+            },
+            {
+                "answer": "FOOD ON YOUR FACE",
+                "points": 2
+            },
+            {
+                "answer": "BAD BREATH",
+                "points": 40
+            },
+            {
+                "answer": "SOMETHING IN MOUTH",
+                "points": 2
+            },
+            {
+                "answer": "A WIFE/SKANK",
+                "points": 4
+            },
+            {
+                "answer": "BEARD/PORN STACHE",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name someone you don't mind your husband kissing.",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "HIS MOM/MY MOM",
+                "points": 43
+            },
+            {
+                "answer": "GRANNY",
+                "points": 5
+            },
+            {
+                "answer": "OUR KIDS",
+                "points": 22
+            },
+            {
+                "answer": "ME!",
+                "points": 3
+            },
+            {
+                "answer": "HIS SISTER",
+                "points": 13
+            },
+            {
+                "answer": "THE DOG/PETS",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank and be specific: My husband will never cheat on me because he loves what?",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "ME",
+                "points": 41
+            },
+            {
+                "answer": "MY HOTTIE MCBODY",
+                "points": 8
+            },
+            {
+                "answer": "OUR FAMILY",
+                "points": 19
+            },
+            {
+                "answer": "MONEY/HIS 401K",
+                "points": 2
+            },
+            {
+                "answer": "MY COOKING",
+                "points": 16
+            },
+            {
+                "answer": "BREATHING/LIVING",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "Name something about a man's bottom that's different from a woman's bottom.",
+        "survey_score": 99,
+        "answers": [
+            {
+                "answer": "BUSHY BUTT HAIR",
+                "points": 33
+            },
+            {
+                "answer": "SMELLS/FARTS MORE",
+                "points": 4
+            },
+            {
+                "answer": "FLAT/SMALL",
+                "points": 31
+            },
+            {
+                "answer": "ROUGH/ZITTY SKIN",
+                "points": 3
+            },
+            {
+                "answer": "FIRM/HARD MUSCLE",
+                "points": 18
+            },
+            {
+                "answer": "BIGGER/WIDER",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name something that men do in public that women should be able to do also.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "GO SHIRTLESS",
+                "points": 73
+            },
+            {
+                "answer": "SPIT",
+                "points": 2
+            },
+            {
+                "answer": "DRAIN THE LIZARD",
+                "points": 15
+            },
+            {
+                "answer": "BURP",
+                "points": 2
+            },
+            {
+                "answer": "DRIVE/PARALLEL PARK",
+                "points": 3
+            },
+            {
+                "answer": "CUSS/YELL",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something a man cracks open.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "BEER/CHAMPAGNE",
+                "points": 70
+            },
+            {
+                "answer": "HIS SKULL",
+                "points": 2
+            },
+            {
+                "answer": "NUTS/PEANUTS",
+                "points": 15
+            },
+            {
+                "answer": "A SODA",
+                "points": 2
+            },
+            {
+                "answer": "AN EGG",
+                "points": 5
+            },
+            {
+                "answer": "A COCONUT",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something a wife might drop her dead cheating husband's ashes down.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "TOILET/PORTA-POTTY",
+                "points": 69
+            },
+            {
+                "answer": "RIVER/BODY OF WATER",
+                "points": 4
+            },
+            {
+                "answer": "DRAIN/DISPOSAL",
+                "points": 10
+            },
+            {
+                "answer": "MOUNTAIN/VOLCANO",
+                "points": 3
+            },
+            {
+                "answer": "TRASH CHUTE",
+                "points": 6
+            },
+            {
+                "answer": "SEWER",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something cold your lover might put on your body.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "ICE/ICE PACK",
+                "points": 64
+            },
+            {
+                "answer": "ICE CREAM",
+                "points": 4
+            },
+            {
+                "answer": "THEIR FEET",
+                "points": 15
+            },
+            {
+                "answer": "THEIR HANDS",
+                "points": 3
+            },
+            {
+                "answer": "LOTION/OIL",
+                "points": 8
+            },
+            {
+                "answer": "WHIPPED CREAM",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something you'd do if you had a crush on the new minister in church.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "GO MORE/GET INVOLVED",
+                "points": 61
+            },
+            {
+                "answer": "NEW CHURCH/DON'T GO",
+                "points": 3
+            },
+            {
+                "answer": "PRAY/REPENT",
+                "points": 17
+            },
+            {
+                "answer": "DRESS LIKE A HO",
+                "points": 2
+            },
+            {
+                "answer": "FLIRT/CHAT/ASK OUT",
+                "points": 11
+            },
+            {
+                "answer": "KEEP IT SECRET",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name someone a bride would be mad that her groom kissed a little too long at their wedding.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "BRIDESMAID/HER BFF",
+                "points": 58
+            },
+            {
+                "answer": "HIS BEST MAN",
+                "points": 7
+            },
+            {
+                "answer": "HIS EX",
+                "points": 11
+            },
+            {
+                "answer": "HOT PASTOR",
+                "points": 2
+            },
+            {
+                "answer": "HER SISTER",
+                "points": 11
+            },
+            {
+                "answer": "HER MOM",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name a part of a woman that moves when she walks in a sexy way.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "HER GLAZED HAMS",
+                "points": 57
+            },
+            {
+                "answer": "HAIR",
+                "points": 2
+            },
+            {
+                "answer": "HIPS",
+                "points": 28
+            },
+            {
+                "answer": "FLIRTY EYES",
+                "points": 2
+            },
+            {
+                "answer": "PINK-NOSED PUPPIES",
+                "points": 6
+            },
+            {
+                "answer": "LEGS",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "What might a wife do with Valentine's Day roses from her cheating husband?",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "TRASH 'EM",
+                "points": 55
+            },
+            {
+                "answer": "RIP UP/MULCH 'EM",
+                "points": 3
+            },
+            {
+                "answer": "THROW AT/HIT HIM",
+                "points": 27
+            },
+            {
+                "answer": "GIVE AWAY/2 HER LOVER",
+                "points": 2
+            },
+            {
+                "answer": "BURN 'EM",
+                "points": 8
+            },
+            {
+                "answer": "STICK HIM W/ THORN",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "You know it's going to be a bad date if, instead of a car, he arrives riding what?",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "BIKE/UNICYCLE",
+                "points": 54
+            },
+            {
+                "answer": "SKATEBOARD",
+                "points": 3
+            },
+            {
+                "answer": "MOTORCYCLE/MOPED",
+                "points": 24
+            },
+            {
+                "answer": "BEAT-UP TRUCK",
+                "points": 2
+            },
+            {
+                "answer": "BUS",
+                "points": 9
+            },
+            {
+                "answer": "HORSE",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name someone a lonely guy would not want to know that he owned an inflatable doll.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "HIS MOMMY",
+                "points": 52
+            },
+            {
+                "answer": "DATE/NEW PROSPECT",
+                "points": 9
+            },
+            {
+                "answer": "HIS BUDS",
+                "points": 12
+            },
+            {
+                "answer": "HIS PASTOR/RABBI",
+                "points": 4
+            },
+            {
+                "answer": "HIS WIFE/MATE",
+                "points": 11
+            },
+            {
+                "answer": "HIS BOSS/COWORKER",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "What does your man do just like a baby?",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "CRY/WHINE/FUSS",
+                "points": 43
+            },
+            {
+                "answer": "SNORE",
+                "points": 7
+            },
+            {
+                "answer": "SLEEP",
+                "points": 22
+            },
+            {
+                "answer": "FART/IN MY LAP",
+                "points": 5
+            },
+            {
+                "answer": "POUT",
+                "points": 12
+            },
+            {
+                "answer": "EAT",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something a woman can hug with no fear of being dumped.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "DOG/PET",
+                "points": 36
+            },
+            {
+                "answer": "TREE",
+                "points": 8
+            },
+            {
+                "answer": "STUFFED ANIMAL",
+                "points": 29
+            },
+            {
+                "answer": "FRIEND",
+                "points": 2
+            },
+            {
+                "answer": "BABY/CHILD",
+                "points": 15
+            },
+            {
+                "answer": "PILLOW",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name a breed of dog whose face looks like some of the guys you've dated.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "BULLDOG",
+                "points": 31
+            },
+            {
+                "answer": "DOBERMAN",
+                "points": 11
+            },
+            {
+                "answer": "PIT BULL",
+                "points": 22
+            },
+            {
+                "answer": "PUG",
+                "points": 9
+            },
+            {
+                "answer": "GERMAN SHEPHERD",
+                "points": 13
+            },
+            {
+                "answer": "BOXER",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name a sound a burglar never wants to hear when he's robbing someone's house.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "ALARM",
+                "points": 27
+            },
+            {
+                "answer": "VOICE/\"FREEZE SUCKA\"",
+                "points": 10
+            },
+            {
+                "answer": "A DOG",
+                "points": 22
+            },
+            {
+                "answer": "DOOR OPENING",
+                "points": 3
+            },
+            {
+                "answer": "GUN COCK/SHOT",
+                "points": 19
+            },
+            {
+                "answer": "POLICE SIREN",
+                "points": 17
+            }
+        ]
+    },
+    {
+        "question": "Name something on a man's body that might be soft like a woman.",
+        "survey_score": 98,
+        "answers": [
+            {
+                "answer": "HANDS",
+                "points": 27
+            },
+            {
+                "answer": "SILKY LOCKS",
+                "points": 15
+            },
+            {
+                "answer": "PRETTY FACE/LIPS",
+                "points": 19
+            },
+            {
+                "answer": "D-CUP MAN BOOBS",
+                "points": 3
+            },
+            {
+                "answer": "FRESHLY SHAVEN BUTT",
+                "points": 18
+            },
+            {
+                "answer": "BELLY",
+                "points": 16
+            }
+        ]
+    },
+    {
+        "question": "If dinosaurs were alive today, what do you think humans would do to them?",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "KILL/EAT 'EM",
+                "points": 68
+            },
+            {
+                "answer": "MAKE 'EM WORK",
+                "points": 3
+            },
+            {
+                "answer": "CAGE/ZOO/PARK",
+                "points": 9
+            },
+            {
+                "answer": "TAKE PIC/INSTAGRAM",
+                "points": 2
+            },
+            {
+                "answer": "RIDE/RACE 'EM",
+                "points": 8
+            },
+            {
+                "answer": "KEEP AS PETS",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something in your bedroom you'd like to replace.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "BED/MATTRESS",
+                "points": 51
+            },
+            {
+                "answer": "CURTAINS",
+                "points": 9
+            },
+            {
+                "answer": "CARPET",
+                "points": 14
+            },
+            {
+                "answer": "DRESSER",
+                "points": 2
+            },
+            {
+                "answer": "MY HUSBAND",
+                "points": 12
+            },
+            {
+                "answer": "CLOSETS",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "What might a wife find in her husband's car that would make him say, \"I have no idea how that got there\"?",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "PANTIES/CHICK DUDS",
+                "points": 47
+            },
+            {
+                "answer": "LIPSTICK",
+                "points": 5
+            },
+            {
+                "answer": "WIENERHOSEN",
+                "points": 22
+            },
+            {
+                "answer": "JEWELRY",
+                "points": 3
+            },
+            {
+                "answer": "PLAYBOY/PORN",
+                "points": 14
+            },
+            {
+                "answer": "WEED/DRUGS",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: I'd have an easier time meeting women if I had a what?",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "WAD OF CASH",
+                "points": 46
+            },
+            {
+                "answer": "DRINK/OR FOUR",
+                "points": 3
+            },
+            {
+                "answer": "CAR/ROADSTER",
+                "points": 35
+            },
+            {
+                "answer": "DESIRE/FOR CHICKS",
+                "points": 2
+            },
+            {
+                "answer": "HOUSE/APT.",
+                "points": 8
+            },
+            {
+                "answer": "LOT OF CONFIDENCE",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "What would you do if you found a pregnancy test in your girlfriend's purse?",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "TALK ABOUT IT",
+                "points": 45
+            },
+            {
+                "answer": "CLAP/BE HAPPY",
+                "points": 2
+            },
+            {
+                "answer": "FREAK/CRY",
+                "points": 42
+            },
+            {
+                "answer": "FAINT",
+                "points": 2
+            },
+            {
+                "answer": "RUN/DISAPPEAR",
+                "points": 4
+            },
+            {
+                "answer": "\"WHO'S THE DADDY?\"",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Tell me something that might be sitting on your lap.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "PET/GUINEA PIG",
+                "points": 43
+            },
+            {
+                "answer": "CELL PHONE",
+                "points": 2
+            },
+            {
+                "answer": "WOMAN/STRIPPER",
+                "points": 28
+            },
+            {
+                "answer": "TV REMOTE",
+                "points": 2
+            },
+            {
+                "answer": "KID/18-YR.-OLD SON",
+                "points": 12
+            },
+            {
+                "answer": "LAPTOP",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name something of Steve Harvey's you'd love to have if he ever gets tired of it.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "ALL THAT CHEDDA!",
+                "points": 41
+            },
+            {
+                "answer": "HIS WIT/TALENT",
+                "points": 4
+            },
+            {
+                "answer": "SUITS/TIES/DUDS",
+                "points": 21
+            },
+            {
+                "answer": "MUSTACHE/TRIMMINGS",
+                "points": 4
+            },
+            {
+                "answer": "HIS 9,000 JOBS",
+                "points": 15
+            },
+            {
+                "answer": "HIS WHEELS",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name something edible that's spreadable.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "BUTTER/MARGARINE",
+                "points": 35
+            },
+            {
+                "answer": "CHOCOLATE",
+                "points": 2
+            },
+            {
+                "answer": "CHEESE",
+                "points": 23
+            },
+            {
+                "answer": "ICING",
+                "points": 2
+            },
+            {
+                "answer": "PEANUT BUTTER",
+                "points": 22
+            },
+            {
+                "answer": "JELLY/JAM",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "Ashes to ashes, dust to dust. Name something on a person that a mortician might adjust.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "FACE/MAKEUP",
+                "points": 33
+            },
+            {
+                "answer": "ARMS/HANDS",
+                "points": 5
+            },
+            {
+                "answer": "HAIR/WIG",
+                "points": 30
+            },
+            {
+                "answer": "HEAD POSITION",
+                "points": 4
+            },
+            {
+                "answer": "CLOTHES/TIE",
+                "points": 20
+            },
+            {
+                "answer": "JUNK/MASSIVE NADS",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name something a man has that jiggles when he walks.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "GUT/FLABDOMEN",
+                "points": 33
+            },
+            {
+                "answer": "PERKY POOPER",
+                "points": 8
+            },
+            {
+                "answer": "KEYS",
+                "points": 19
+            },
+            {
+                "answer": "MAN BOOBS",
+                "points": 4
+            },
+            {
+                "answer": "CHANGE",
+                "points": 19
+            },
+            {
+                "answer": "NADS/\"FROG EYES\"",
+                "points": 14
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: The directions say, \"To get your inflatable doll started, blow into her\" what?",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "MOUTH",
+                "points": 32
+            },
+            {
+                "answer": "BELLY BUTTON",
+                "points": 9
+            },
+            {
+                "answer": "BOTTOM",
+                "points": 20
+            },
+            {
+                "answer": "NOZZLE/VALVE/TUBE",
+                "points": 7
+            },
+            {
+                "answer": "EAR",
+                "points": 15
+            },
+            {
+                "answer": "BOOBS",
+                "points": 14
+            }
+        ]
+    },
+    {
+        "question": "Name something you might see in a hot tub the morning after a wild party.",
+        "survey_score": 97,
+        "answers": [
+            {
+                "answer": "CLOTHES/MY BIKINI",
+                "points": 31
+            },
+            {
+                "answer": "CUPS/GLASSES",
+                "points": 5
+            },
+            {
+                "answer": "BEER CANS/BOTTLES",
+                "points": 28
+            },
+            {
+                "answer": "PEE/FLOATING TURD",
+                "points": 3
+            },
+            {
+                "answer": "WIENERHOSEN",
+                "points": 23
+            },
+            {
+                "answer": "PUKE",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name a plus to working in a morgue.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "QUIET/NO COMPLAINTS",
+                "points": 83
+            },
+            {
+                "answer": "ALWAYS HAVE BUSINESS",
+                "points": 2
+            },
+            {
+                "answer": "FUNERAL DISCOUNTS",
+                "points": 4
+            },
+            {
+                "answer": "GOOD MONEY",
+                "points": 2
+            },
+            {
+                "answer": "MAKE DEAD LOOK SEXY",
+                "points": 3
+            },
+            {
+                "answer": "WEAR WHAT I WANT",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Name something that makes a kiss tickle.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "HAIR/HER BEARD",
+                "points": 76
+            },
+            {
+                "answer": "NOSES RUBBING",
+                "points": 2
+            },
+            {
+                "answer": "SLITHERING TONGUE",
+                "points": 10
+            },
+            {
+                "answer": "STATIC ELECTRICITY",
+                "points": 2
+            },
+            {
+                "answer": "LIPS",
+                "points": 3
+            },
+            {
+                "answer": "NERVES/NEW LOVE",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something a first-time parachuter might do on the way down.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "SCREAM/CUSS",
+                "points": 55
+            },
+            {
+                "answer": "CRY",
+                "points": 4
+            },
+            {
+                "answer": "PRAY",
+                "points": 20
+            },
+            {
+                "answer": "HURL",
+                "points": 3
+            },
+            {
+                "answer": "PEE/FLOAT A DOODY",
+                "points": 9
+            },
+            {
+                "answer": "FAINT",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: My date was great right up until he said he had a what?",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "WIFE/BOYFRIEND",
+                "points": 54
+            },
+            {
+                "answer": "FOOT FETISH",
+                "points": 2
+            },
+            {
+                "answer": "STD/BLOODY COUGH",
+                "points": 21
+            },
+            {
+                "answer": "WIG ON",
+                "points": 2
+            },
+            {
+                "answer": "KID",
+                "points": 13
+            },
+            {
+                "answer": "PET SNAKE",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Give me a complaint you might have if you were dating a caveman.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "STINKY/BAD HYGIENE",
+                "points": 53
+            },
+            {
+                "answer": "HIS STUPID CLUB",
+                "points": 2
+            },
+            {
+                "answer": "TOO MUCH HAIR",
+                "points": 25
+            },
+            {
+                "answer": "CAVE LIFE",
+                "points": 2
+            },
+            {
+                "answer": "DRAGS ME BY HAIR",
+                "points": 10
+            },
+            {
+                "answer": "TOO CONTROLLING",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "No one turned up to your party. Why?",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "FORGOT TO INVITE",
+                "points": 48
+            },
+            {
+                "answer": "I'M BUSY",
+                "points": 2
+            },
+            {
+                "answer": "I'M DISLIKED",
+                "points": 20
+            },
+            {
+                "answer": "NO FOOD",
+                "points": 2
+            },
+            {
+                "answer": "WRONG DAY",
+                "points": 18
+            },
+            {
+                "answer": "NO BOOZE/BAD BOOZE",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something the farmer's pig might do to look more like her idol, Miss Piggy.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "MAKEUP/MASCARA",
+                "points": 46
+            },
+            {
+                "answer": "SING/TALK",
+                "points": 4
+            },
+            {
+                "answer": "HAIRDO/BOW/WIG",
+                "points": 26
+            },
+            {
+                "answer": "SHAVE",
+                "points": 2
+            },
+            {
+                "answer": "WEAR DRESS/HAT",
+                "points": 11
+            },
+            {
+                "answer": "TAKE BATH/SHOWER",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something an elephant's body has that you're glad you don't have.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "TRUNK/BIG NOSE",
+                "points": 46
+            },
+            {
+                "answer": "WRINKLES",
+                "points": 6
+            },
+            {
+                "answer": "HUGE FLOPPY EARS",
+                "points": 22
+            },
+            {
+                "answer": "A TAIL",
+                "points": 4
+            },
+            {
+                "answer": "TUSKS",
+                "points": 10
+            },
+            {
+                "answer": "FAT/A WIDE BOOTY",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: I can honestly say I have more what than my husband?",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "BRAINS/SENSE",
+                "points": 46
+            },
+            {
+                "answer": "COMPASSION",
+                "points": 7
+            },
+            {
+                "answer": "PATIENCE",
+                "points": 17
+            },
+            {
+                "answer": "\"BALLS\"",
+                "points": 5
+            },
+            {
+                "answer": "HAIR",
+                "points": 12
+            },
+            {
+                "answer": "MONEY",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Tell me something your wife might do that you'd better notice.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "DRESS UP/SEXY",
+                "points": 38
+            },
+            {
+                "answer": "COOK/FAVORITE DISH",
+                "points": 7
+            },
+            {
+                "answer": "GET HAIRCUT",
+                "points": 30
+            },
+            {
+                "answer": "REDECORATE",
+                "points": 5
+            },
+            {
+                "answer": "HINT AT ANNIVERSARY",
+                "points": 8
+            },
+            {
+                "answer": "NEW MAKEUP",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name a place you would hate to be when you realize you didn't zip up your pants.",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "CHURCH",
+                "points": 36
+            },
+            {
+                "answer": "STORE/MALL",
+                "points": 4
+            },
+            {
+                "answer": "WORK/INTERVIEW",
+                "points": 33
+            },
+            {
+                "answer": "WEDDING",
+                "points": 3
+            },
+            {
+                "answer": "ON STAGE",
+                "points": 11
+            },
+            {
+                "answer": "SCHOOL",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "I'd walk around the house nude if I didn't have what?",
+        "survey_score": 96,
+        "answers": [
+            {
+                "answer": "FAMILY/KIDS THERE",
+                "points": 33
+            },
+            {
+                "answer": "PETS/PERVY DOG",
+                "points": 5
+            },
+            {
+                "answer": "A BAD BOD/FAT",
+                "points": 30
+            },
+            {
+                "answer": "A DRAFTY HOUSE",
+                "points": 2
+            },
+            {
+                "answer": "NEIGHBORS",
+                "points": 15
+            },
+            {
+                "answer": "WINDOWS",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "Name something that's bouncy.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "A BALL",
+                "points": 79
+            },
+            {
+                "answer": "HOT SET OF KNOCKERS",
+                "points": 3
+            },
+            {
+                "answer": "MY SOFT SHINY HAIR",
+                "points": 5
+            },
+            {
+                "answer": "A BOUNCE HOUSE",
+                "points": 2
+            },
+            {
+                "answer": "A TRAMPOLINE",
+                "points": 3
+            },
+            {
+                "answer": "A BALLOON",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: If God didn't want women to attract men, he wouldn't have given them what?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "GLAND OF MILK & HONEY",
+                "points": 68
+            },
+            {
+                "answer": "BRAINS",
+                "points": 4
+            },
+            {
+                "answer": "PRETTY FACES",
+                "points": 9
+            },
+            {
+                "answer": "PERSONALITIES",
+                "points": 2
+            },
+            {
+                "answer": "INVITING VA-JAYS",
+                "points": 6
+            },
+            {
+                "answer": "LICKABLE LEGS",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "If a man doesn't want a woman to get the wrong idea, he'll break up with her before what day?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "VALENTINE'S DAY",
+                "points": 64
+            },
+            {
+                "answer": "CHRISTMAS",
+                "points": 3
+            },
+            {
+                "answer": "BIRTHDAY",
+                "points": 11
+            },
+            {
+                "answer": "FRIDAY/WEEKEND",
+                "points": 3
+            },
+            {
+                "answer": "THEIR WEDDING DAY",
+                "points": 7
+            },
+            {
+                "answer": "THEIR ANNIVERSARY",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank with a word beginning with the letter F: This dress makes me look ______.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "FAT",
+                "points": 57
+            },
+            {
+                "answer": "FANCY",
+                "points": 3
+            },
+            {
+                "answer": "FABULOUS",
+                "points": 21
+            },
+            {
+                "answer": "FRUMPY",
+                "points": 2
+            },
+            {
+                "answer": "FANTASTIC",
+                "points": 7
+            },
+            {
+                "answer": "FINE",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "If the woman next door is a nudist, name something you hope she does outdoors.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "EXERCISE/DOWNW'D DOG",
+                "points": 48
+            },
+            {
+                "answer": "WASH THE CAR",
+                "points": 3
+            },
+            {
+                "answer": "SUNBATHE/OIL UP",
+                "points": 18
+            },
+            {
+                "answer": "HAVE SEX",
+                "points": 3
+            },
+            {
+                "answer": "YARD WORK/GARDEN",
+                "points": 16
+            },
+            {
+                "answer": "BEND OVER",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Tell me a kids' breakfast cereal character that might be a good name for a male stripper.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "TONY THE TIGER",
+                "points": 47
+            },
+            {
+                "answer": "TRIX RABBIT",
+                "points": 5
+            },
+            {
+                "answer": "CAP'N CRUNCH",
+                "points": 25
+            },
+            {
+                "answer": "COUNT CHOCULA",
+                "points": 3
+            },
+            {
+                "answer": "TOUCAN SAM",
+                "points": 8
+            },
+            {
+                "answer": "LUCKY THE LEPRECHAUN",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "If Santa went to a bar, who might be his wingman?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "RUDOLPH",
+                "points": 46
+            },
+            {
+                "answer": "JACK FROST",
+                "points": 2
+            },
+            {
+                "answer": "STUDLY ELF",
+                "points": 35
+            },
+            {
+                "answer": "MRS. CLAUS/FOR 3-WAY",
+                "points": 2
+            },
+            {
+                "answer": "FROSTY THE SNOWMAN",
+                "points": 6
+            },
+            {
+                "answer": "EASTER BUNNY",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "To a bull, name the sexiest part of a cow.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "THEM TEATIES!",
+                "points": 46
+            },
+            {
+                "answer": "HOT HORNS",
+                "points": 3
+            },
+            {
+                "answer": "FINE BEHIND",
+                "points": 26
+            },
+            {
+                "answer": "BEEFY LEGS/ANKLES",
+                "points": 3
+            },
+            {
+                "answer": "CUTE FACE/EYES",
+                "points": 11
+            },
+            {
+                "answer": "SWISHY TAIL",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "If a girlfriend dumped you at 8 p.m., what would you be doing at 9 p.m.?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "BREWSKIS W/ BROS",
+                "points": 46
+            },
+            {
+                "answer": "CRYING",
+                "points": 2
+            },
+            {
+                "answer": "NEW CHICK/HER SIS",
+                "points": 23
+            },
+            {
+                "answer": "EAT'G/WHOLE PIZZA",
+                "points": 2
+            },
+            {
+                "answer": "WATCHING TV",
+                "points": 18
+            },
+            {
+                "answer": "SLEEPING",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "It's bad if a wife finds another woman's panties. It's worse if she finds them where?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "BED/HER PILLOW",
+                "points": 45
+            },
+            {
+                "answer": "IN A DRAWER",
+                "points": 5
+            },
+            {
+                "answer": "HUBBY'S BODY/ORIFICE",
+                "points": 28
+            },
+            {
+                "answer": "ON HERSELF!",
+                "points": 3
+            },
+            {
+                "answer": "CAR/GLOVE BOX",
+                "points": 8
+            },
+            {
+                "answer": "HUBBY'S POCKET",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name a specific way you can tell your date thinks you're a big bore.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "YAWNS",
+                "points": 45
+            },
+            {
+                "answer": "CHECKS WATCH",
+                "points": 6
+            },
+            {
+                "answer": "LOOKS AROUND/IGNORES",
+                "points": 14
+            },
+            {
+                "answer": "LEAVES EARLY",
+                "points": 5
+            },
+            {
+                "answer": "ON PHONE/TEXTS",
+                "points": 13
+            },
+            {
+                "answer": "SLEEPS",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name something that's easy to pick.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "MY SNOTLOCKER",
+                "points": 43
+            },
+            {
+                "answer": "CLOTHES/SOCKS",
+                "points": 3
+            },
+            {
+                "answer": "FRUIT/FOOD",
+                "points": 39
+            },
+            {
+                "answer": "SIDES",
+                "points": 2
+            },
+            {
+                "answer": "FLOWERS",
+                "points": 5
+            },
+            {
+                "answer": "MY METH TEETH",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "You want an apple bottom. But instead, yours is shaped like what fruit?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "PEAR",
+                "points": 42
+            },
+            {
+                "answer": "PUMPKIN",
+                "points": 3
+            },
+            {
+                "answer": "MELON/WATERMELON",
+                "points": 26
+            },
+            {
+                "answer": "APRICOT",
+                "points": 2
+            },
+            {
+                "answer": "GRAPEFRUIT",
+                "points": 15
+            },
+            {
+                "answer": "BUNCH OF GRAPES",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "If you want there to be a next time, name something you shouldn't do while making love.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "SAY WRONG NAME",
+                "points": 42
+            },
+            {
+                "answer": "TALK/COMPLAIN",
+                "points": 8
+            },
+            {
+                "answer": "FALL ASLEEP",
+                "points": 20
+            },
+            {
+                "answer": "FART DURING BIG \"O\"",
+                "points": 3
+            },
+            {
+                "answer": "LAST 30 SECONDS",
+                "points": 11
+            },
+            {
+                "answer": "USE PHONE/INSTAGRAM",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "If we promise not to tell your husband, name a place you'd flirt with other men.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "STORE/WALMART",
+                "points": 41
+            },
+            {
+                "answer": "THE GYM",
+                "points": 7
+            },
+            {
+                "answer": "WORK",
+                "points": 15
+            },
+            {
+                "answer": "CAFE/COFFEE SHOP",
+                "points": 5
+            },
+            {
+                "answer": "BAR/NIGHTCLUB",
+                "points": 15
+            },
+            {
+                "answer": "ONLINE/FACEBOOK",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name something you don't like to see on your husband's face.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "FACIAL HAIR",
+                "points": 35
+            },
+            {
+                "answer": "GUILT",
+                "points": 5
+            },
+            {
+                "answer": "FROWN/ANGER",
+                "points": 20
+            },
+            {
+                "answer": "SNOT",
+                "points": 3
+            },
+            {
+                "answer": "FOOD/MAYO",
+                "points": 17
+            },
+            {
+                "answer": "LIPSTICK",
+                "points": 15
+            }
+        ]
+    },
+    {
+        "question": "Name something a really cheap guy might do at a restaurant so he doesn't have to pay.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "BAIL/HIT BATHROOM",
+                "points": 34
+            },
+            {
+                "answer": "HAVE WATER & BREAD",
+                "points": 5
+            },
+            {
+                "answer": "COMPLAIN/PLANT A BUG",
+                "points": 28
+            },
+            {
+                "answer": "TELL DATE TO PAY",
+                "points": 3
+            },
+            {
+                "answer": "\"FORGET\" WALLET",
+                "points": 16
+            },
+            {
+                "answer": "ACT ILL",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Who might you have to share a bed with and you hope they don't sleep in the nude?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "MOM/WELL-HUNG DAD",
+                "points": 33
+            },
+            {
+                "answer": "MY KIDS",
+                "points": 6
+            },
+            {
+                "answer": "BROTHER/SISTER",
+                "points": 24
+            },
+            {
+                "answer": "IN-LAWS",
+                "points": 4
+            },
+            {
+                "answer": "GRAMPS/GRANNY",
+                "points": 15
+            },
+            {
+                "answer": "A FRIEND",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "When you meet your boyfriend's mother, name a question she might ask that you'd refuse to answer.",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "# OF DUDES BEFORE?",
+                "points": 32
+            },
+            {
+                "answer": "MAKE LOTSA MONEY?",
+                "points": 9
+            },
+            {
+                "answer": "BOINKING MY BOY?",
+                "points": 25
+            },
+            {
+                "answer": "WHAT U WEIGH, MISSY?",
+                "points": 8
+            },
+            {
+                "answer": "AGE/OVER 18?",
+                "points": 11
+            },
+            {
+                "answer": "PREGNANT YET?",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: I'm looking for a woman with a really big what?",
+        "survey_score": 95,
+        "answers": [
+            {
+                "answer": "BANK ACCT./DOWRY",
+                "points": 29
+            },
+            {
+                "answer": "MELON BOOTY",
+                "points": 7
+            },
+            {
+                "answer": "HEART",
+                "points": 28
+            },
+            {
+                "answer": "PERSONALITY",
+                "points": 2
+            },
+            {
+                "answer": "PAIR OF KNOCKERS",
+                "points": 21
+            },
+            {
+                "answer": "BRAIN/IQ",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name something that, if Steve Harvey wanted to give you, you would gladly accept.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "$$$/100 MILLION",
+                "points": 77
+            },
+            {
+                "answer": "VACATION/WITH HIM",
+                "points": 2
+            },
+            {
+                "answer": "A TONGUE KISS/HUG",
+                "points": 5
+            },
+            {
+                "answer": "PAGEANT TITLE/CROWN",
+                "points": 2
+            },
+            {
+                "answer": "CAR/A ROLLS",
+                "points": 5
+            },
+            {
+                "answer": "HOUSE",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something a man called Big Daddy might have a lot of.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "MONEY",
+                "points": 65
+            },
+            {
+                "answer": "CARS",
+                "points": 3
+            },
+            {
+                "answer": "SIZE/FAT/HEIGHT",
+                "points": 13
+            },
+            {
+                "answer": "POWER/CHARISMA",
+                "points": 3
+            },
+            {
+                "answer": "CHICKS/BIG MAMAS",
+                "points": 6
+            },
+            {
+                "answer": "KIDS",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Men like women in lingerie. Women like men in what?",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "SEXY DUDS/UNIFORM",
+                "points": 64
+            },
+            {
+                "answer": "BED",
+                "points": 2
+            },
+            {
+                "answer": "THE BUFF",
+                "points": 18
+            },
+            {
+                "answer": "HANDCUFFS",
+                "points": 2
+            },
+            {
+                "answer": "THE KITCHEN",
+                "points": 4
+            },
+            {
+                "answer": "NICE CARS/TESLAS",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something it would be weird for twins to share.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "SPOUSE/DATE",
+                "points": 56
+            },
+            {
+                "answer": "A FIRST NAME",
+                "points": 4
+            },
+            {
+                "answer": "A TOOTHBRUSH",
+                "points": 18
+            },
+            {
+                "answer": "FOOD/BABY BOTTLE",
+                "points": 4
+            },
+            {
+                "answer": "UNDIES",
+                "points": 8
+            },
+            {
+                "answer": "A BED",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "No one ever had to teach a baby how to do what?",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "CRY/SCREAM",
+                "points": 53
+            },
+            {
+                "answer": "SMILE/LAUGH",
+                "points": 4
+            },
+            {
+                "answer": "DUMP/SPRAY PEE",
+                "points": 19
+            },
+            {
+                "answer": "BREATHE",
+                "points": 2
+            },
+            {
+                "answer": "EAT/SUCKLE",
+                "points": 10
+            },
+            {
+                "answer": "CRAWL",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: The handyman's wife thought he was having an affair because she found lipstick on his what?",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "SHIRT/COLLAR",
+                "points": 48
+            },
+            {
+                "answer": "TOOLBOX",
+                "points": 3
+            },
+            {
+                "answer": "HAMMER/TOOLS",
+                "points": 21
+            },
+            {
+                "answer": "UNDIES",
+                "points": 3
+            },
+            {
+                "answer": "NECK/BODY",
+                "points": 11
+            },
+            {
+                "answer": "TOOL BELT",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "When you were a kid, name a specific place you knew monsters were hiding.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "UNDER BED",
+                "points": 45
+            },
+            {
+                "answer": "MOUNTAIN/WOODS",
+                "points": 2
+            },
+            {
+                "answer": "CLOSET",
+                "points": 36
+            },
+            {
+                "answer": "STAIRS/UNDER THEM",
+                "points": 2
+            },
+            {
+                "answer": "BASEMENT",
+                "points": 7
+            },
+            {
+                "answer": "ATTIC",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Name something Powerball lottery winners probably worry about.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "GREEDY \"PALS\"/KIN",
+                "points": 37
+            },
+            {
+                "answer": "LOSING TICKET",
+                "points": 4
+            },
+            {
+                "answer": "TAXES",
+                "points": 25
+            },
+            {
+                "answer": "SALESPEOPLE",
+                "points": 3
+            },
+            {
+                "answer": "THEFT/CRIME TARGET",
+                "points": 21
+            },
+            {
+                "answer": "LOSING ANONYMITY",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: My man is like a box of chocolates. He's what?",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "A SURPRISE/NEVER SAME",
+                "points": 33
+            },
+            {
+                "answer": "NUTTY",
+                "points": 2
+            },
+            {
+                "answer": "SWEET",
+                "points": 31
+            },
+            {
+                "answer": "DARK",
+                "points": 2
+            },
+            {
+                "answer": "SOFT ON INSIDE",
+                "points": 15
+            },
+            {
+                "answer": "OH SO YUMMY!",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Uh-oh -- grandpa just put his hearing aid in his ______.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "SNOT LOCKER",
+                "points": 32
+            },
+            {
+                "answer": "POCKET",
+                "points": 4
+            },
+            {
+                "answer": "MOUTH",
+                "points": 23
+            },
+            {
+                "answer": "DENTURE CLEANER",
+                "points": 3
+            },
+            {
+                "answer": "BUTT/BROWN RECLUSE",
+                "points": 19
+            },
+            {
+                "answer": "DRINK/COFFEE",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "Name something about a pig that the other farm animals make fun of.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "CURLY TAIL",
+                "points": 32
+            },
+            {
+                "answer": "OINK/SQUEAL/GRUNT",
+                "points": 8
+            },
+            {
+                "answer": "SNOUT/NOSE",
+                "points": 21
+            },
+            {
+                "answer": "NO HAIR/WIRY HAIR",
+                "points": 2
+            },
+            {
+                "answer": "MUDDY/STINKY",
+                "points": 16
+            },
+            {
+                "answer": "FAT/OVEREATER",
+                "points": 15
+            }
+        ]
+    },
+    {
+        "question": "Instead of hiring someone else to do it, name something a cheap dad might do at his daughter's wedding.",
+        "survey_score": 94,
+        "answers": [
+            {
+                "answer": "DJ/PLAY MUSIC",
+                "points": 25
+            },
+            {
+                "answer": "CATER/BAKE CAKE",
+                "points": 12
+            },
+            {
+                "answer": "TAKE PICS/VIDEO",
+                "points": 23
+            },
+            {
+                "answer": "DECORATE/SET UP",
+                "points": 5
+            },
+            {
+                "answer": "SING",
+                "points": 15
+            },
+            {
+                "answer": "BARTEND",
+                "points": 14
+            }
+        ]
+    },
+    {
+        "question": "Name something the new guy at a nudist camp hides behind.",
+        "survey_score": 93,
+        "answers": [
+            {
+                "answer": "BUSH/TREE/LEAF",
+                "points": 77
+            },
+            {
+                "answer": "DOOR/DOORJAMB",
+                "points": 2
+            },
+            {
+                "answer": "PERSON/FAT GUY",
+                "points": 6
+            },
+            {
+                "answer": "HIS HANDS",
+                "points": 2
+            },
+            {
+                "answer": "A SIGN",
+                "points": 3
+            },
+            {
+                "answer": "A CHAIR",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name a way insects are killed that would be a horrible way for you to die.",
+        "survey_score": 93,
+        "answers": [
+            {
+                "answer": "SQUASHED/SWATTED",
+                "points": 73
+            },
+            {
+                "answer": "ZAPPED",
+                "points": 2
+            },
+            {
+                "answer": "POISONED",
+                "points": 7
+            },
+            {
+                "answer": "DISMEMBERED",
+                "points": 2
+            },
+            {
+                "answer": "HIT WINDSHIELD",
+                "points": 7
+            },
+            {
+                "answer": "BURNED/MAG. GLASS",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Name something of grandpa's that might end up in grandma's bra when they make out.",
+        "survey_score": 93,
+        "answers": [
+            {
+                "answer": "HIS CHOMPERS",
+                "points": 64
+            },
+            {
+                "answer": "HIS FACE/MOUTH",
+                "points": 2
+            },
+            {
+                "answer": "HIS ARTHRITIC HAND",
+                "points": 20
+            },
+            {
+                "answer": "HALF-CHEWED FOOD",
+                "points": 2
+            },
+            {
+                "answer": "HAIR/FROM HIS EAR",
+                "points": 3
+            },
+            {
+                "answer": "HEARING AID",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "If Barbie could talk, name something she might complain about.",
+        "survey_score": 93,
+        "answers": [
+            {
+                "answer": "KEN/HAS NO WANG",
+                "points": 49
+            },
+            {
+                "answer": "DIETING/FOOD",
+                "points": 6
+            },
+            {
+                "answer": "HER BODY/STIFF",
+                "points": 19
+            },
+            {
+                "answer": "ALWAYS SMILING",
+                "points": 3
+            },
+            {
+                "answer": "HER CLOTHES/SHOES",
+                "points": 9
+            },
+            {
+                "answer": "HER HAIR",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something you have that's cuter than anyone else's.",
+        "survey_score": 93,
+        "answers": [
+            {
+                "answer": "KIDS/GRANDKIDS",
+                "points": 33
+            },
+            {
+                "answer": "TUSH/ROSEBUD",
+                "points": 5
+            },
+            {
+                "answer": "PET/PUSSY CAT",
+                "points": 25
+            },
+            {
+                "answer": "PURSE",
+                "points": 2
+            },
+            {
+                "answer": "FACE/SMILE",
+                "points": 21
+            },
+            {
+                "answer": "SPOUSE/MATE",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "When a cheating husband dies, what might his wife literally do over his dead body?",
+        "survey_score": 93,
+        "answers": [
+            {
+                "answer": "DANCE",
+                "points": 30
+            },
+            {
+                "answer": "CRY",
+                "points": 4
+            },
+            {
+                "answer": "LAUGH/SMILE",
+                "points": 29
+            },
+            {
+                "answer": "HAVE SEX ON IT",
+                "points": 4
+            },
+            {
+                "answer": "PEE/TAKE DUMP",
+                "points": 14
+            },
+            {
+                "answer": "SPIT/BIG LOOGIE",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "When you were a kid, name a place your parents would take you kicking and screaming.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "DOCTOR/DENTIST",
+                "points": 72
+            },
+            {
+                "answer": "SCHOOL",
+                "points": 2
+            },
+            {
+                "answer": "CHURCH",
+                "points": 9
+            },
+            {
+                "answer": "BATHROOM",
+                "points": 2
+            },
+            {
+                "answer": "POOL/SWIM LESSONS",
+                "points": 5
+            },
+            {
+                "answer": "BARBER/HAIR SALON",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Name something you might learn to do in elf school.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "BUILD TOYS",
+                "points": 68
+            },
+            {
+                "answer": "FLY SLEIGH",
+                "points": 2
+            },
+            {
+                "answer": "WRAP GIFTS",
+                "points": 12
+            },
+            {
+                "answer": "SMILE/HAVE FUN",
+                "points": 2
+            },
+            {
+                "answer": "SEW/MAKE CLOTHES",
+                "points": 4
+            },
+            {
+                "answer": "SING CAROLS",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name someone a stripper would hate to see sitting in the audience.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "DAD/MOM",
+                "points": 68
+            },
+            {
+                "answer": "HER EX",
+                "points": 4
+            },
+            {
+                "answer": "HER MAN/HUBBY",
+                "points": 8
+            },
+            {
+                "answer": "CELEB/R. KELLY",
+                "points": 3
+            },
+            {
+                "answer": "COP",
+                "points": 5
+            },
+            {
+                "answer": "CLERGY/PASTOR",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something you can honestly say you've never made love in while it's moving.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "CAR/TRUCK/RV",
+                "points": 57
+            },
+            {
+                "answer": "BOAT",
+                "points": 4
+            },
+            {
+                "answer": "AIRPLANE",
+                "points": 15
+            },
+            {
+                "answer": "ROLLER COASTER",
+                "points": 4
+            },
+            {
+                "answer": "TRAIN",
+                "points": 7
+            },
+            {
+                "answer": "BUS",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name a reason a very attractive woman might have a hard time finding a boyfriend.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "'TUDE/PERSONALITY",
+                "points": 53
+            },
+            {
+                "answer": "GOLD DIGGER/BROKE",
+                "points": 4
+            },
+            {
+                "answer": "TOO HOT/INTIMIDATES",
+                "points": 15
+            },
+            {
+                "answer": "HAS BUTT BREATH",
+                "points": 4
+            },
+            {
+                "answer": "SHE'S DUMB AS DIRT",
+                "points": 9
+            },
+            {
+                "answer": "SHE'S TOO PICKY",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something an ugly guy gets that could turn him into a chick magnet.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "MONEY/GREAT JOB",
+                "points": 52
+            },
+            {
+                "answer": "TRENDY HAIRCUT",
+                "points": 3
+            },
+            {
+                "answer": "SWEET CAR",
+                "points": 26
+            },
+            {
+                "answer": "STUDLY THREADS",
+                "points": 2
+            },
+            {
+                "answer": "CUTE DOG",
+                "points": 5
+            },
+            {
+                "answer": "HUMOR/PERSONALITY",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something a wife might do behind her husband's back.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "SHOP/SPEND MONEY",
+                "points": 50
+            },
+            {
+                "answer": "FLIRT",
+                "points": 2
+            },
+            {
+                "answer": "SHAG/HIS DAD",
+                "points": 33
+            },
+            {
+                "answer": "SURPRISE PARTY",
+                "points": 2
+            },
+            {
+                "answer": "STICK TONGUE OUT",
+                "points": 3
+            },
+            {
+                "answer": "PIG OUT",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Name something you need to do if you're going as Steve Harvey for Halloween.",
+        "survey_score": 92,
+        "answers": [
+            {
+                "answer": "SHAVE HEAD/BALD CAP",
+                "points": 33
+            },
+            {
+                "answer": "WHITEN MY TEETH",
+                "points": 9
+            },
+            {
+                "answer": "DRESS WELL/SUIT",
+                "points": 17
+            },
+            {
+                "answer": "BE FUNNY",
+                "points": 8
+            },
+            {
+                "answer": "GROW STACHE",
+                "points": 13
+            },
+            {
+                "answer": "BECOME BLACK",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name an inappropriate gift for a man to give his brother's wife.",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "LINGERIE/NIGHTIE",
+                "points": 61
+            },
+            {
+                "answer": "DOZEN RED ROSES",
+                "points": 2
+            },
+            {
+                "answer": "TOY/RUBBER WANG",
+                "points": 12
+            },
+            {
+                "answer": "PERFUME",
+                "points": 2
+            },
+            {
+                "answer": "CONDOMS",
+                "points": 9
+            },
+            {
+                "answer": "JEWELRY/DIAMOND RING",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name something a dog might do a lot more of if it got into his owner's stash of marijuana.",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "EAT/CHEETOS",
+                "points": 45
+            },
+            {
+                "answer": "ROLL AROUND",
+                "points": 3
+            },
+            {
+                "answer": "SLEEP/LIE AROUND",
+                "points": 33
+            },
+            {
+                "answer": "RUN/CHASE CATS",
+                "points": 3
+            },
+            {
+                "answer": "GET SICK/VISIT VET",
+                "points": 4
+            },
+            {
+                "answer": "LICK HIMSELF",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "What's the first question someone might ask when they wake up from a coma?",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "WHERE AM I?",
+                "points": 45
+            },
+            {
+                "answer": "WHAT HAPPENED?",
+                "points": 5
+            },
+            {
+                "answer": "WHAT DAY/YEAR?",
+                "points": 26
+            },
+            {
+                "answer": "WHO AM I?",
+                "points": 3
+            },
+            {
+                "answer": "HOW LONG IN COMA?",
+                "points": 6
+            },
+            {
+                "answer": "WHO ARE YOU?",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something an attractive woman tells you she has that might scare you off.",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "DISEASE/EVERY STD",
+                "points": 44
+            },
+            {
+                "answer": "MONEY/BIG JOB",
+                "points": 3
+            },
+            {
+                "answer": "KIDS/QUINTUPLETS",
+                "points": 22
+            },
+            {
+                "answer": "TOUGH/MOB FAMILY",
+                "points": 2
+            },
+            {
+                "answer": "A MAN/IN NFL",
+                "points": 11
+            },
+            {
+                "answer": "6-INCH WANG",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something Popeye has that you have, too.",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "BIG GUNS/MUSCLE",
+                "points": 39
+            },
+            {
+                "answer": "SPINACH",
+                "points": 8
+            },
+            {
+                "answer": "BABE",
+                "points": 15
+            },
+            {
+                "answer": "TATTOO",
+                "points": 7
+            },
+            {
+                "answer": "A PIPE",
+                "points": 13
+            },
+            {
+                "answer": "BALD HEAD",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name an animal with big breasts.",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "COW",
+                "points": 35
+            },
+            {
+                "answer": "ELEPHANT",
+                "points": 4
+            },
+            {
+                "answer": "GORILLA/APE",
+                "points": 28
+            },
+            {
+                "answer": "HUMAN/TUBBY HUBBY",
+                "points": 3
+            },
+            {
+                "answer": "TURKEY",
+                "points": 11
+            },
+            {
+                "answer": "CHICKEN",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Strip what?",
+        "survey_score": 91,
+        "answers": [
+            {
+                "answer": "STRIPTEASE",
+                "points": 24
+            },
+            {
+                "answer": "STRIP NAKED",
+                "points": 6
+            },
+            {
+                "answer": "STRIP POKER",
+                "points": 23
+            },
+            {
+                "answer": "STRIP SEARCH",
+                "points": 5
+            },
+            {
+                "answer": "STRIP CLUB",
+                "points": 19
+            },
+            {
+                "answer": "STRIP MALL",
+                "points": 14
+            }
+        ]
+    },
+    {
+        "question": "Name another famous bear that Yogi Bear might get into a fight with.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "SMOKEY BEAR",
+                "points": 65
+            },
+            {
+                "answer": "PADDINGTON BEAR",
+                "points": 2
+            },
+            {
+                "answer": "BOO-BOO BEAR",
+                "points": 10
+            },
+            {
+                "answer": "MAX BAER SR./JR.",
+                "points": 2
+            },
+            {
+                "answer": "WINNIE THE POOH",
+                "points": 9
+            },
+            {
+                "answer": "FOZZIE BEAR",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "In a pinch, what might you use toilet paper for besides its intended use?",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "BLOW/WIPE NOSE",
+                "points": 59
+            },
+            {
+                "answer": "TAKE OFF MAKEUP",
+                "points": 3
+            },
+            {
+                "answer": "CLEAN HOUSE/SPILLS",
+                "points": 19
+            },
+            {
+                "answer": "COFFEE FILTER",
+                "points": 2
+            },
+            {
+                "answer": "STOP BLEED'G/BANDAGE",
+                "points": 4
+            },
+            {
+                "answer": "AS NAPKINS",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something Pinocchio might use to give himself a nose job.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "SAW",
+                "points": 54
+            },
+            {
+                "answer": "FILE",
+                "points": 5
+            },
+            {
+                "answer": "SANDER/SANDPAPER",
+                "points": 11
+            },
+            {
+                "answer": "AXE",
+                "points": 4
+            },
+            {
+                "answer": "THE TRUTH/A LIE",
+                "points": 9
+            },
+            {
+                "answer": "KNIFE/WHITTLE",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name someone who might tell you to take a deep breath.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "DOCTOR",
+                "points": 54
+            },
+            {
+                "answer": "COACH/INSTRUCTOR",
+                "points": 7
+            },
+            {
+                "answer": "FRIEND",
+                "points": 8
+            },
+            {
+                "answer": "THERAPIST/SHRINK",
+                "points": 5
+            },
+            {
+                "answer": "MOM",
+                "points": 8
+            },
+            {
+                "answer": "SPOUSE/MATE",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name a place a man likes to go that's not a good place for him to propose marriage.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "BAR/NIGHTCLUB",
+                "points": 41
+            },
+            {
+                "answer": "GYM",
+                "points": 2
+            },
+            {
+                "answer": "STRIP JOINT",
+                "points": 30
+            },
+            {
+                "answer": "RESTAURANT/HOOTERS",
+                "points": 2
+            },
+            {
+                "answer": "SPORTS VENUE/BOWL'G",
+                "points": 13
+            },
+            {
+                "answer": "BATHROOM/STALL",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "Name an animal that can give the zookeeper an awesome hickey.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "MONKEY/APE",
+                "points": 41
+            },
+            {
+                "answer": "LEECH",
+                "points": 6
+            },
+            {
+                "answer": "ANTEATER/AARDVARK",
+                "points": 20
+            },
+            {
+                "answer": "OCTOPUS",
+                "points": 3
+            },
+            {
+                "answer": "GIRAFFE",
+                "points": 11
+            },
+            {
+                "answer": "ELEPHANT",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "What do you ask a first date about which you want to know the truth, the whole truth, and nothing but the truth?",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "MARRIED/SINGLE?",
+                "points": 40
+            },
+            {
+                "answer": "DIG DUDES?",
+                "points": 5
+            },
+            {
+                "answer": "JOB/SALARY?",
+                "points": 17
+            },
+            {
+                "answer": "CHURCH?",
+                "points": 4
+            },
+            {
+                "answer": "KIDS/EVIL SPAWN?",
+                "points": 12
+            },
+            {
+                "answer": "AGE/BIRTHDAY?",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name a place that's hard to sneak out of once you're there.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "CHURCH",
+                "points": 37
+            },
+            {
+                "answer": "THEATER/CONCERT",
+                "points": 7
+            },
+            {
+                "answer": "POLICE STATION/JAIL",
+                "points": 21
+            },
+            {
+                "answer": "A WEDDING",
+                "points": 3
+            },
+            {
+                "answer": "WORK/BIZ MEETING",
+                "points": 12
+            },
+            {
+                "answer": "HOME/RELATIVE'S",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "I wouldn't date a man who refuses to wear what?",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "DEODORANT",
+                "points": 34
+            },
+            {
+                "answer": "PANTS",
+                "points": 5
+            },
+            {
+                "answer": "UNDERWEAR",
+                "points": 31
+            },
+            {
+                "answer": "CONDOM/PAPA STOPPA",
+                "points": 4
+            },
+            {
+                "answer": "ANY CLOTHES",
+                "points": 9
+            },
+            {
+                "answer": "SHOES/SANDALS",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something you've caught your spouse doing in the middle of sex.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "TV/MAURY POVICH",
+                "points": 32
+            },
+            {
+                "answer": "YAWNING",
+                "points": 8
+            },
+            {
+                "answer": "SLEEPING",
+                "points": 22
+            },
+            {
+                "answer": "EATING",
+                "points": 5
+            },
+            {
+                "answer": "TEXT'G/CHECK CELL",
+                "points": 15
+            },
+            {
+                "answer": "SILENTLY FARTING",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "What would you do if you woke up tomorrow morning and you were completely bald?",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "YELL/FREAK/CRY",
+                "points": 30
+            },
+            {
+                "answer": "TOSS HAIR STUFF",
+                "points": 7
+            },
+            {
+                "answer": "NOTHING/ROCK IT!",
+                "points": 27
+            },
+            {
+                "answer": "BUY A WIG",
+                "points": 6
+            },
+            {
+                "answer": "WEAR A HAT",
+                "points": 11
+            },
+            {
+                "answer": "CALL A DOCTOR",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something your wife calls you that makes you feel good.",
+        "survey_score": 90,
+        "answers": [
+            {
+                "answer": "BABY/BABE/BAE",
+                "points": 26
+            },
+            {
+                "answer": "STUD/MUFFIN",
+                "points": 14
+            },
+            {
+                "answer": "SEXY",
+                "points": 16
+            },
+            {
+                "answer": "SWEETHEART/SWEETIE",
+                "points": 3
+            },
+            {
+                "answer": "HONEY",
+                "points": 16
+            },
+            {
+                "answer": "HANDSOME",
+                "points": 15
+            }
+        ]
+    },
+    {
+        "question": "Name something that gives you a buzz.",
+        "survey_score": 89,
+        "answers": [
+            {
+                "answer": "ALCOHOL",
+                "points": 70
+            },
+            {
+                "answer": "HAPPINESS/JOY",
+                "points": 3
+            },
+            {
+                "answer": "CAFFEINE/SODA",
+                "points": 6
+            },
+            {
+                "answer": "MY BARBER",
+                "points": 2
+            },
+            {
+                "answer": "A FAT BLUNT",
+                "points": 5
+            },
+            {
+                "answer": "HOT BABE/MY BOO",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "A man might suspect his wife hates him when she housebreaks the dog on his what?",
+        "survey_score": 89,
+        "answers": [
+            {
+                "answer": "SHOES/CLOTHES",
+                "points": 53
+            },
+            {
+                "answer": "GOLF CLUBS",
+                "points": 3
+            },
+            {
+                "answer": "PILLOW/SIDE OF BED",
+                "points": 13
+            },
+            {
+                "answer": "NEWSPAPER/MAGS",
+                "points": 2
+            },
+            {
+                "answer": "CHAIR/SOFA SEAT",
+                "points": 13
+            },
+            {
+                "answer": "CAR",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name something a nudist might want to warm up before using.",
+        "survey_score": 89,
+        "answers": [
+            {
+                "answer": "CHAIR",
+                "points": 45
+            },
+            {
+                "answer": "WATER/SHOWER",
+                "points": 5
+            },
+            {
+                "answer": "TOWEL/BLANKET",
+                "points": 19
+            },
+            {
+                "answer": "TOILET SEAT",
+                "points": 4
+            },
+            {
+                "answer": "HANDS/BODY",
+                "points": 9
+            },
+            {
+                "answer": "LOTION/SUNSCREEN",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something you'd be happy with, but your mother thinks you could do better.",
+        "survey_score": 89,
+        "answers": [
+            {
+                "answer": "MY GUY/IN SAN QUENTIN",
+                "points": 43
+            },
+            {
+                "answer": "MY KIDS",
+                "points": 7
+            },
+            {
+                "answer": "MY WEIGHT",
+                "points": 12
+            },
+            {
+                "answer": "MY COOKING",
+                "points": 6
+            },
+            {
+                "answer": "MY HOUSEKEEPING",
+                "points": 11
+            },
+            {
+                "answer": "MY JOB",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "If you caught a mermaid, tell me a reason you might throw her back.",
+        "survey_score": 89,
+        "answers": [
+            {
+                "answer": "FISHY SMELL",
+                "points": 29
+            },
+            {
+                "answer": "BLABS/NAGS",
+                "points": 7
+            },
+            {
+                "answer": "UGLY FACE",
+                "points": 20
+            },
+            {
+                "answer": "TOO YOUNG",
+                "points": 3
+            },
+            {
+                "answer": "NEEDS WATER TO LIVE",
+                "points": 19
+            },
+            {
+                "answer": "NO COOCHIE",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "When the Jolly Green Giant proposed to his lady love, instead of a diamond, the ring had one perfect what?",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "PEA",
+                "points": 53
+            },
+            {
+                "answer": "GREEN GEM/EMERALD",
+                "points": 5
+            },
+            {
+                "answer": "BEAN/GREEN BEAN",
+                "points": 14
+            },
+            {
+                "answer": "BROCCOLI FLORET",
+                "points": 3
+            },
+            {
+                "answer": "CARROT",
+                "points": 7
+            },
+            {
+                "answer": "CORN KERNEL",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something Santa might do right after having a pot brownie at Snoop Dogg's house.",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "PIG OUT/CHUG MILK",
+                "points": 46
+            },
+            {
+                "answer": "DANCE/NAE NAE",
+                "points": 5
+            },
+            {
+                "answer": "SLEEP/PASS OUT",
+                "points": 20
+            },
+            {
+                "answer": "GET THE GIGGLES",
+                "points": 3
+            },
+            {
+                "answer": "RAP/JINGLE BELLS",
+                "points": 8
+            },
+            {
+                "answer": "FLY/CRASH SLEIGH",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something that gets rolled out.",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "RED CARPET/RUG",
+                "points": 45
+            },
+            {
+                "answer": "\"THE BARREL\"",
+                "points": 2
+            },
+            {
+                "answer": "DOUGH/BREAD/PIE",
+                "points": 34
+            },
+            {
+                "answer": "A COT",
+                "points": 2
+            },
+            {
+                "answer": "A TIGHT JOINT, YO!",
+                "points": 3
+            },
+            {
+                "answer": "TOILET PAPER",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "question": "If a man could read his wife's mind, what would he hate to discover she's thinking of doing?",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "LEAVING HIS ARSE",
+                "points": 36
+            },
+            {
+                "answer": "EAT'G/ENTIRE HAM",
+                "points": 2
+            },
+            {
+                "answer": "HOT STUD/SWIM TEAM",
+                "points": 28
+            },
+            {
+                "answer": "CLEANING",
+                "points": 2
+            },
+            {
+                "answer": "SHOP'G/SPEND'G",
+                "points": 14
+            },
+            {
+                "answer": "KILLING HIM",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "When a man comes home, he'd hate to see a note from his wife that says \"Gone to\" where?",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "MALL/CAR DEALER",
+                "points": 32
+            },
+            {
+                "answer": "BED",
+                "points": 5
+            },
+            {
+                "answer": "MY FOLKS'/COME BY",
+                "points": 23
+            },
+            {
+                "answer": "BAR/NIGHTCLUB",
+                "points": 4
+            },
+            {
+                "answer": "MY BOYFRIEND'S/EX'S",
+                "points": 14
+            },
+            {
+                "answer": "VEGAS/VACATION",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name something a man hates being forced to do with his wife's friends.",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "GO SHOPPING",
+                "points": 26
+            },
+            {
+                "answer": "DANCE",
+                "points": 6
+            },
+            {
+                "answer": "EAT/DINNER",
+                "points": 21
+            },
+            {
+                "answer": "PARTIES/BABY SHOWER",
+                "points": 6
+            },
+            {
+                "answer": "TALK/LISTEN TO",
+                "points": 20
+            },
+            {
+                "answer": "WATCH MOVIE/BEACHES",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "If a mermaid and a merman were getting married, name something that could ruin their special day.",
+        "survey_score": 88,
+        "answers": [
+            {
+                "answer": "DROUGHT/LOW TIDE",
+                "points": 22
+            },
+            {
+                "answer": "TSUNAMI/TIDAL WAVE",
+                "points": 10
+            },
+            {
+                "answer": "HURRICANE/STORM",
+                "points": 22
+            },
+            {
+                "answer": "OIL/DIRTY WATER",
+                "points": 5
+            },
+            {
+                "answer": "A SHARK/FISH",
+                "points": 16
+            },
+            {
+                "answer": "FISHERMAN/HARPOON",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "Name a sport a man teaches a woman so he'll have an excuse to put his arms around her.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "GOLF",
+                "points": 55
+            },
+            {
+                "answer": "BASEBALL",
+                "points": 5
+            },
+            {
+                "answer": "TENNIS",
+                "points": 8
+            },
+            {
+                "answer": "WRESTLING",
+                "points": 4
+            },
+            {
+                "answer": "FOOTBALL",
+                "points": 8
+            },
+            {
+                "answer": "POOL/BILLIARDS",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something even worse than a fly that you might find in your soup.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "HAIR/SHORT & CURLY",
+                "points": 46
+            },
+            {
+                "answer": "BAND-AID",
+                "points": 4
+            },
+            {
+                "answer": "COCKROACH",
+                "points": 13
+            },
+            {
+                "answer": "SPIT/BIG LOOGIE",
+                "points": 3
+            },
+            {
+                "answer": "FINGER/FINGERNAIL",
+                "points": 12
+            },
+            {
+                "answer": "SPIDER",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something real or fictional that has wings.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "BIRD",
+                "points": 43
+            },
+            {
+                "answer": "AIRPLANE",
+                "points": 7
+            },
+            {
+                "answer": "ANGEL",
+                "points": 12
+            },
+            {
+                "answer": "UNICORN",
+                "points": 7
+            },
+            {
+                "answer": "PEGASUS",
+                "points": 10
+            },
+            {
+                "answer": "DRAGON",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name something specific a woman needs that makes her too needy for you.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "MOOLAH",
+                "points": 39
+            },
+            {
+                "answer": "JEWELRY",
+                "points": 5
+            },
+            {
+                "answer": "ATTENTION/CHECK-INS",
+                "points": 28
+            },
+            {
+                "answer": "HUGS/SPOONING",
+                "points": 4
+            },
+            {
+                "answer": "PRAISE/VALIDAT'N",
+                "points": 6
+            },
+            {
+                "answer": "CLOTHES/SHOES",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Other than jail, I wish I had a \"Get out of ______\" card.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "WORK",
+                "points": 33
+            },
+            {
+                "answer": "HELL",
+                "points": 4
+            },
+            {
+                "answer": "DEBT/BILLS",
+                "points": 28
+            },
+            {
+                "answer": "CLEANING/LAUNDRY",
+                "points": 3
+            },
+            {
+                "answer": "MARRIAGE/RELA'SHIP",
+                "points": 10
+            },
+            {
+                "answer": "TROUBLE/DOGHOUSE",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: It might be fun for a day to be Mrs. Tom ______.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "HANKS",
+                "points": 30
+            },
+            {
+                "answer": "JONES",
+                "points": 9
+            },
+            {
+                "answer": "CRUISE",
+                "points": 16
+            },
+            {
+                "answer": "THUMB",
+                "points": 8
+            },
+            {
+                "answer": "BRADY",
+                "points": 12
+            },
+            {
+                "answer": "SELLECK",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Name something your husband has that would hurt his feelings if you made fun of it.",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "A DINKY WINKY",
+                "points": 29
+            },
+            {
+                "answer": "AN ACCENT/FRENCH",
+                "points": 3
+            },
+            {
+                "answer": "HAIR ISSUES/BALD'G",
+                "points": 26
+            },
+            {
+                "answer": "HEIGHT/OF 5-YR. OLD",
+                "points": 2
+            },
+            {
+                "answer": "TOO SCRAWNY/FAT",
+                "points": 23
+            },
+            {
+                "answer": "CLOTHES/VELOUR SUIT",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "When a man swims in cold water, his package shrinks from the size of zucchini to what vegetable?",
+        "survey_score": 87,
+        "answers": [
+            {
+                "answer": "BABY CARROT",
+                "points": 26
+            },
+            {
+                "answer": "PEPPER/JALAPENO",
+                "points": 5
+            },
+            {
+                "answer": "PICKLE/GHERKIN",
+                "points": 23
+            },
+            {
+                "answer": "CHERRY TOMATO",
+                "points": 4
+            },
+            {
+                "answer": "BEAN/LIMA BEAN",
+                "points": 15
+            },
+            {
+                "answer": "PEA/PEAPOD",
+                "points": 14
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Before his big date, the teenage pirate asked, \"Dad, can I borrow your\" what?",
+        "survey_score": 86,
+        "answers": [
+            {
+                "answer": "SHIP/DINGHY",
+                "points": 36
+            },
+            {
+                "answer": "HOOK",
+                "points": 7
+            },
+            {
+                "answer": "SWORD/CUTLASS",
+                "points": 14
+            },
+            {
+                "answer": "BOOZE/RUM",
+                "points": 3
+            },
+            {
+                "answer": "EYEPATCH",
+                "points": 14
+            },
+            {
+                "answer": "CARRRR, ARR",
+                "points": 12
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: I'm the sexiest man in my what?",
+        "survey_score": 86,
+        "answers": [
+            {
+                "answer": "HOME/BEDROOM",
+                "points": 35
+            },
+            {
+                "answer": "NEIGHBORHOOD",
+                "points": 4
+            },
+            {
+                "answer": "MIND/DREAMS",
+                "points": 32
+            },
+            {
+                "answer": "WORKPLACE",
+                "points": 3
+            },
+            {
+                "answer": "UGLY FAMILY",
+                "points": 8
+            },
+            {
+                "answer": "GENERATION",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "What would you do if your man wanted to weigh you every week?",
+        "survey_score": 86,
+        "answers": [
+            {
+                "answer": "DUMP THE SCHMUCK",
+                "points": 31
+            },
+            {
+                "answer": "WEIGH HIM TOO",
+                "points": 5
+            },
+            {
+                "answer": "SAY NO",
+                "points": 22
+            },
+            {
+                "answer": "TOSS/SABOTAGE SCALE",
+                "points": 4
+            },
+            {
+                "answer": "GET MAD/BEAT HIM",
+                "points": 19
+            },
+            {
+                "answer": "CRY",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name a food that makes you think about sex.",
+        "survey_score": 86,
+        "answers": [
+            {
+                "answer": "BANANA",
+                "points": 31
+            },
+            {
+                "answer": "ICE CREAM",
+                "points": 5
+            },
+            {
+                "answer": "OYSTERS",
+                "points": 19
+            },
+            {
+                "answer": "CHOCOLATE",
+                "points": 3
+            },
+            {
+                "answer": "HOT DOG",
+                "points": 14
+            },
+            {
+                "answer": "CUCUMBER",
+                "points": 14
+            }
+        ]
+    },
+    {
+        "question": "In elementary school, name something little Dracula brought in for show and tell.",
+        "survey_score": 86,
+        "answers": [
+            {
+                "answer": "BLOOD/TO DRINK",
+                "points": 30
+            },
+            {
+                "answer": "HIS COFFIN",
+                "points": 7
+            },
+            {
+                "answer": "CUTE PET BAT",
+                "points": 20
+            },
+            {
+                "answer": "MONSTER/FRANKENSTEIN",
+                "points": 4
+            },
+            {
+                "answer": "FANGS/HIS BABY FANGS",
+                "points": 16
+            },
+            {
+                "answer": "HIS CAPE",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Instead of a birthday cake, the wife surprised the husband with a lit candle stuck in her what?",
+        "survey_score": 86,
+        "answers": [
+            {
+                "answer": "JUGS/GLAND CANYON",
+                "points": 24
+            },
+            {
+                "answer": "\"PEACH COBBLER\"",
+                "points": 8
+            },
+            {
+                "answer": "MOUTH",
+                "points": 23
+            },
+            {
+                "answer": "HAND",
+                "points": 4
+            },
+            {
+                "answer": "BELLY BUTTON",
+                "points": 17
+            },
+            {
+                "answer": "HERSHEY HIGHWAY",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name something you'd be shocked to find in the cookies grandma baked for you.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "POT/DRUGS/LSD",
+                "points": 67
+            },
+            {
+                "answer": "HER TEETH",
+                "points": 3
+            },
+            {
+                "answer": "ALCOHOL/BRANDY",
+                "points": 4
+            },
+            {
+                "answer": "FRUIT/PRUNES",
+                "points": 3
+            },
+            {
+                "answer": "BUGS/MAGGOTS",
+                "points": 4
+            },
+            {
+                "answer": "HAIR/GRAY PUBE",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: A woman might get fired as a stripper if her ______ is too big.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "GUT/WAIST",
+                "points": 47
+            },
+            {
+                "answer": "OUTFIT/UNDERWEAR",
+                "points": 4
+            },
+            {
+                "answer": "BOOTIOUS MAXIMUS",
+                "points": 21
+            },
+            {
+                "answer": "NOSE",
+                "points": 4
+            },
+            {
+                "answer": "CHEST/LEFT BOOB",
+                "points": 5
+            },
+            {
+                "answer": "EGO/ATTITUDE",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Two ______s are better than one.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "HEADS/MINDS",
+                "points": 43
+            },
+            {
+                "answer": "HANDS",
+                "points": 3
+            },
+            {
+                "answer": "DOLLARS/MILLIONS",
+                "points": 15
+            },
+            {
+                "answer": "DRINKS/BEERS",
+                "points": 3
+            },
+            {
+                "answer": "LOVERS",
+                "points": 14
+            },
+            {
+                "answer": "SERVINGS OF FOOD",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Tongue ______.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "TONGUE-TIED",
+                "points": 33
+            },
+            {
+                "answer": "TONGUE DEPRESSOR",
+                "points": 7
+            },
+            {
+                "answer": "TONGUE-IN-CHEEK",
+                "points": 23
+            },
+            {
+                "answer": "TONGUE KISS",
+                "points": 4
+            },
+            {
+                "answer": "TONGUE TWISTER",
+                "points": 10
+            },
+            {
+                "answer": "TONGUE-LASHING",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: ______ women make men nervous.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "BEAUTIFUL/HOT",
+                "points": 31
+            },
+            {
+                "answer": "SMART",
+                "points": 6
+            },
+            {
+                "answer": "BIG/PUDGY",
+                "points": 21
+            },
+            {
+                "answer": "CRAZY/FREAKY",
+                "points": 3
+            },
+            {
+                "answer": "STRONG POWERFUL",
+                "points": 14
+            },
+            {
+                "answer": "AGGRESSIVE/PUSHY",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name something you wouldn't want to be on when it starts to fall apart.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "AIRPLANE",
+                "points": 29
+            },
+            {
+                "answer": "BUILDING/ROOF",
+                "points": 5
+            },
+            {
+                "answer": "AMUSEMENT RIDE",
+                "points": 26
+            },
+            {
+                "answer": "BICYCLE",
+                "points": 3
+            },
+            {
+                "answer": "BRIDGE",
+                "points": 13
+            },
+            {
+                "answer": "BOAT/SHIP",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something a secretary might put in her mean boss's coffee.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "LAXATIVE/3 DOSES",
+                "points": 27
+            },
+            {
+                "answer": "HER WARM WHIZ",
+                "points": 7
+            },
+            {
+                "answer": "SPIT",
+                "points": 21
+            },
+            {
+                "answer": "TOO MUCH SUGAR",
+                "points": 5
+            },
+            {
+                "answer": "SALT",
+                "points": 18
+            },
+            {
+                "answer": "POISON",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name something you should never do when you're kissing someone.",
+        "survey_score": 85,
+        "answers": [
+            {
+                "answer": "LET ONE RIP",
+                "points": 19
+            },
+            {
+                "answer": "PUKE/IN HER MOUTH",
+                "points": 14
+            },
+            {
+                "answer": "SNEEZE/COUGH",
+                "points": 18
+            },
+            {
+                "answer": "OPEN EYES/OGLE BABE",
+                "points": 4
+            },
+            {
+                "answer": "TALK/RATE THE KISS",
+                "points": 15
+            },
+            {
+                "answer": "BURP",
+                "points": 15
+            }
+        ]
+    },
+    {
+        "question": "Name something a man would hate to fall out of his pants when he starts to dance.",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "WALLET/MONEY",
+                "points": 47
+            },
+            {
+                "answer": "TURD/BUTT GRAVY",
+                "points": 3
+            },
+            {
+                "answer": "DONG CORLEONE",
+                "points": 16
+            },
+            {
+                "answer": "UNDIES/HIS MOM'S",
+                "points": 3
+            },
+            {
+                "answer": "CONDOM/X-SMALL",
+                "points": 10
+            },
+            {
+                "answer": "CELL PHONE",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name a kind of business you'd be surprised your grandparents opened.",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "PORN/ADULT TOYS",
+                "points": 46
+            },
+            {
+                "answer": "75 & UP BROTHEL",
+                "points": 4
+            },
+            {
+                "answer": "BAR/NIGHTCLUB",
+                "points": 17
+            },
+            {
+                "answer": "STRIP JOINT",
+                "points": 4
+            },
+            {
+                "answer": "POT BIZ/METH LAB",
+                "points": 9
+            },
+            {
+                "answer": "BAKERY/RESTAURANT",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Give me an S word that describes how your man would look in a Speedo.",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "SEXY",
+                "points": 33
+            },
+            {
+                "answer": "SCARY",
+                "points": 4
+            },
+            {
+                "answer": "STUPID",
+                "points": 22
+            },
+            {
+                "answer": "SUPERB",
+                "points": 3
+            },
+            {
+                "answer": "SILLY",
+                "points": 16
+            },
+            {
+                "answer": "SWEET",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something you'd hate to be in the middle of doing when you get the hiccups.",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "FROST'G THE COOKIE",
+                "points": 31
+            },
+            {
+                "answer": "SURGERY/DENTAL",
+                "points": 4
+            },
+            {
+                "answer": "SPEAKING/PUBLIC",
+                "points": 20
+            },
+            {
+                "answer": "KISSING",
+                "points": 4
+            },
+            {
+                "answer": "EAT'G/DRINK'G",
+                "points": 18
+            },
+            {
+                "answer": "SING'G/AT THE MET",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "A girl might say, \"I'm never dating that guy again. He ______ed during the entire date.\"",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "TALKED/COMPLAINED",
+                "points": 29
+            },
+            {
+                "answer": "BURPED",
+                "points": 6
+            },
+            {
+                "answer": "FARTED/STANK",
+                "points": 24
+            },
+            {
+                "answer": "DRANK BOOZE",
+                "points": 3
+            },
+            {
+                "answer": "TEXTED/USED PHONE",
+                "points": 13
+            },
+            {
+                "answer": "SLEPT",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Tell me a reason why you would instantly fail your driving test.",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "CAR ACCIDENT",
+                "points": 29
+            },
+            {
+                "answer": "HIT PERSON/TESTER",
+                "points": 7
+            },
+            {
+                "answer": "RUN LIGHT/STOP SIGN",
+                "points": 16
+            },
+            {
+                "answer": "FORGOT SEAT BELT",
+                "points": 6
+            },
+            {
+                "answer": "SHOW UP DRUNK",
+                "points": 13
+            },
+            {
+                "answer": "BAD EYES/BLIND",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "If a wife with short hair finds a long hair on her husband, how might he explain it?",
+        "survey_score": 84,
+        "answers": [
+            {
+                "answer": "FROM DOG/ANIMAL",
+                "points": 27
+            },
+            {
+                "answer": "\"VERY CAREFULLY\"",
+                "points": 4
+            },
+            {
+                "answer": "HIS MOM'S/RELATIVE'S",
+                "points": 24
+            },
+            {
+                "answer": "BLEW IN THE WIND",
+                "points": 4
+            },
+            {
+                "answer": "SOMEONE AT WORK",
+                "points": 19
+            },
+            {
+                "answer": "HIS/GOT HAIRCUT",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "If you had a talking scale, name one specific word you wouldn't want it to call you.",
+        "survey_score": 83,
+        "answers": [
+            {
+                "answer": "FAT/FATTY/FATSO",
+                "points": 67
+            },
+            {
+                "answer": "SKINNY",
+                "points": 3
+            },
+            {
+                "answer": "PIGGY/HOG",
+                "points": 4
+            },
+            {
+                "answer": "TUBBY/TUBS",
+                "points": 3
+            },
+            {
+                "answer": "WHALE",
+                "points": 3
+            },
+            {
+                "answer": "OBESE",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "question": "Name something that some women never stop doing.",
+        "survey_score": 83,
+        "answers": [
+            {
+                "answer": "TALK'G/NAGGING",
+                "points": 55
+            },
+            {
+                "answer": "PUT'G ON MAKEUP",
+                "points": 5
+            },
+            {
+                "answer": "SHOP'G/SPEND'G",
+                "points": 9
+            },
+            {
+                "answer": "FIXING THEIR HAIR",
+                "points": 4
+            },
+            {
+                "answer": "CARING/MOTHERING",
+                "points": 5
+            },
+            {
+                "answer": "WORRYING",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Grandma says she'll date any guy who's got a what?",
+        "survey_score": 83,
+        "answers": [
+            {
+                "answer": "WAD O' DOUGH/401K",
+                "points": 30
+            },
+            {
+                "answer": "HOUSE/MANSION",
+                "points": 4
+            },
+            {
+                "answer": "CAR/OLDSMOBILE",
+                "points": 19
+            },
+            {
+                "answer": "SMILE/SET OF TEETH",
+                "points": 3
+            },
+            {
+                "answer": "PULSE/HEARTBEAT",
+                "points": 18
+            },
+            {
+                "answer": "WOODY/VIAGRA",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Pop ______.",
+        "survey_score": 83,
+        "answers": [
+            {
+                "answer": "POP GOES THE WEASEL",
+                "points": 28
+            },
+            {
+                "answer": "POP MUSIC",
+                "points": 4
+            },
+            {
+                "answer": "POP-TARTS",
+                "points": 28
+            },
+            {
+                "answer": "POPSICLE",
+                "points": 4
+            },
+            {
+                "answer": "POPCORN",
+                "points": 13
+            },
+            {
+                "answer": "POP ROCKS",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name a fun place a person plans to have his funeral so it will attract a big crowd.",
+        "survey_score": 82,
+        "answers": [
+            {
+                "answer": "THEME PARK/FAIR",
+                "points": 41
+            },
+            {
+                "answer": "CASINO",
+                "points": 5
+            },
+            {
+                "answer": "STADIUM/SPORT EVENT",
+                "points": 15
+            },
+            {
+                "answer": "CAFE/PIZZA HUT",
+                "points": 4
+            },
+            {
+                "answer": "BAR/NIGHTCLUB",
+                "points": 9
+            },
+            {
+                "answer": "BEACH/OCEAN",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name something a man might insist his mail-order bride has.",
+        "survey_score": 82,
+        "answers": [
+            {
+                "answer": "HOT BOD/MILK MAKERS",
+                "points": 38
+            },
+            {
+                "answer": "SMARTS/SENSE",
+                "points": 4
+            },
+            {
+                "answer": "LOOKS/HAIR/TEETH",
+                "points": 22
+            },
+            {
+                "answer": "FREE RETURNS/POSTAGE",
+                "points": 3
+            },
+            {
+                "answer": "MONEY/DOWRY",
+                "points": 10
+            },
+            {
+                "answer": "COOKING SKILLS",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name the first thing a 100-year-old man might reach for when he wakes up.",
+        "survey_score": 82,
+        "answers": [
+            {
+                "answer": "GLASSES",
+                "points": 37
+            },
+            {
+                "answer": "WOMAN",
+                "points": 4
+            },
+            {
+                "answer": "TEETH/DENTURES",
+                "points": 30
+            },
+            {
+                "answer": "BEER/BOOZE",
+                "points": 3
+            },
+            {
+                "answer": "CANE/WALKER",
+                "points": 4
+            },
+            {
+                "answer": "PILLS/VIAGRA",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something a man would be horrified to realize his second wife does just like his first.",
+        "survey_score": 82,
+        "answers": [
+            {
+                "answer": "NAGS/ARGUES",
+                "points": 22
+            },
+            {
+                "answer": "SLEEPS/SNORES",
+                "points": 9
+            },
+            {
+                "answer": "FLIRTS/CHEATS",
+                "points": 18
+            },
+            {
+                "answer": "RIDES MY BONY PONY",
+                "points": 7
+            },
+            {
+                "answer": "COOKS",
+                "points": 16
+            },
+            {
+                "answer": "SHOPS/SPENDS",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name something a multitasking wife does during sex.",
+        "survey_score": 81,
+        "answers": [
+            {
+                "answer": "MAKE LIST/SCHEDULE",
+                "points": 31
+            },
+            {
+                "answer": "CLEAN/MAKE BED",
+                "points": 6
+            },
+            {
+                "answer": "READ/TEXT/E-MAIL",
+                "points": 23
+            },
+            {
+                "answer": "PAY BILLS",
+                "points": 5
+            },
+            {
+                "answer": "CALL/HER MOM",
+                "points": 8
+            },
+            {
+                "answer": "HER NAILS",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name a kind of business you'd be shocked went topless.",
+        "survey_score": 81,
+        "answers": [
+            {
+                "answer": "REST./CHUCK E. CHEESE",
+                "points": 23
+            },
+            {
+                "answer": "BAR/CLUB",
+                "points": 9
+            },
+            {
+                "answer": "BANK",
+                "points": 14
+            },
+            {
+                "answer": "STORE/GROCERY",
+                "points": 8
+            },
+            {
+                "answer": "DOCTOR/DENTIST",
+                "points": 14
+            },
+            {
+                "answer": "CHURCH",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "What might a man do if his ex-wife was telling everyone that he has a teeny weenie?",
+        "survey_score": 81,
+        "answers": [
+            {
+                "answer": "SHE'S LYING/GET MAD",
+                "points": 22
+            },
+            {
+                "answer": "CONFRONT HER",
+                "points": 7
+            },
+            {
+                "answer": "IGNORE/LAUGH OFF",
+                "points": 19
+            },
+            {
+                "answer": "GET BUFF/WORK OUT",
+                "points": 6
+            },
+            {
+                "answer": "LIE/RUMOR ABOUT HER",
+                "points": 16
+            },
+            {
+                "answer": "SHOW IT OFF/POST PIC",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "You'd really have to love someone in order to kiss them while they're doing what?",
+        "survey_score": 80,
+        "answers": [
+            {
+                "answer": "PEE/PLANTING CORN",
+                "points": 39
+            },
+            {
+                "answer": "HAVING SEX",
+                "points": 5
+            },
+            {
+                "answer": "EATING/CHEWING",
+                "points": 17
+            },
+            {
+                "answer": "BRUSH TEETH/FLOSS'G",
+                "points": 4
+            },
+            {
+                "answer": "HURLING",
+                "points": 9
+            },
+            {
+                "answer": "COUGH/SNEEZING",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something you hope doesn't come out of you while you're sleeping.",
+        "survey_score": 80,
+        "answers": [
+            {
+                "answer": "WARM GOLDEN RAIN/PEE",
+                "points": 33
+            },
+            {
+                "answer": "SNORE",
+                "points": 7
+            },
+            {
+                "answer": "DROOL",
+                "points": 18
+            },
+            {
+                "answer": "POO/DEUCE JUICE",
+                "points": 5
+            },
+            {
+                "answer": "AIR BISCUIT",
+                "points": 9
+            },
+            {
+                "answer": "WORDS/WRONG NAME",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name something a doctor might ask a patient to do that you'd be surprised to hear a vet say to an animal.",
+        "survey_score": 80,
+        "answers": [
+            {
+                "answer": "TURN HEAD & COUGH",
+                "points": 23
+            },
+            {
+                "answer": "LIE BACK/RELAX",
+                "points": 6
+            },
+            {
+                "answer": "OPEN UP/SAY AHH",
+                "points": 18
+            },
+            {
+                "answer": "EAT WELL/GO VEGAN",
+                "points": 4
+            },
+            {
+                "answer": "UNDRESS/PUT GOWN ON",
+                "points": 16
+            },
+            {
+                "answer": "BEND OVER",
+                "points": 13
+            }
+        ]
+    },
+    {
+        "question": "Name something you'd love Steve Harvey to teach your man how to do better.",
+        "survey_score": 79,
+        "answers": [
+            {
+                "answer": "BE FUNNY/LAUGH",
+                "points": 34
+            },
+            {
+                "answer": "TREAT WOMEN NICELY",
+                "points": 7
+            },
+            {
+                "answer": "LISTEN/SHUT UP",
+                "points": 14
+            },
+            {
+                "answer": "DRESS/WEAR SUIT",
+                "points": 5
+            },
+            {
+                "answer": "MAKE MONEY",
+                "points": 11
+            },
+            {
+                "answer": "KISS/TONSIL HOCKEY",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "If Jane went on \"The Bachelorette,\" she might say to Tarzan, \"Will you accept this\" what?",
+        "survey_score": 79,
+        "answers": [
+            {
+                "answer": "BANANA",
+                "points": 24
+            },
+            {
+                "answer": "RING",
+                "points": 7
+            },
+            {
+                "answer": "ROSE/FLOWER",
+                "points": 22
+            },
+            {
+                "answer": "MONKEY/APE",
+                "points": 5
+            },
+            {
+                "answer": "VINE/ROPE",
+                "points": 13
+            },
+            {
+                "answer": "LOINCLOTH/PELT",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name the first thing you'd do if a UFO landed in your backyard.",
+        "survey_score": 78,
+        "answers": [
+            {
+                "answer": "TAKE PIC/VIDEO",
+                "points": 23
+            },
+            {
+                "answer": "\"HI ALIENS! 'SUP?\"",
+                "points": 8
+            },
+            {
+                "answer": "RUN",
+                "points": 18
+            },
+            {
+                "answer": "GRAB A GUN",
+                "points": 6
+            },
+            {
+                "answer": "CALL 911/FBI",
+                "points": 12
+            },
+            {
+                "answer": "HIDE/LOCK DOORS",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "Name something a baker might put inside his sweet buns.",
+        "survey_score": 78,
+        "answers": [
+            {
+                "answer": "CINNAMON",
+                "points": 21
+            },
+            {
+                "answer": "CHOCOLATE/CHIPS",
+                "points": 8
+            },
+            {
+                "answer": "SUGAR/BROWN SUGAR",
+                "points": 18
+            },
+            {
+                "answer": "RAISINS/FRUIT",
+                "points": 6
+            },
+            {
+                "answer": "CREAM",
+                "points": 16
+            },
+            {
+                "answer": "JELLY/JAM",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something you're good at throwing.",
+        "survey_score": 77,
+        "answers": [
+            {
+                "answer": "A BALL",
+                "points": 28
+            },
+            {
+                "answer": "DISHES",
+                "points": 6
+            },
+            {
+                "answer": "A FIT/TANTRUM",
+                "points": 25
+            },
+            {
+                "answer": "TRASH",
+                "points": 4
+            },
+            {
+                "answer": "KISSES",
+                "points": 7
+            },
+            {
+                "answer": "INSULTS/WORDS",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "The Easter Bunny brings kids candy. What might he bring to adults?",
+        "survey_score": 76,
+        "answers": [
+            {
+                "answer": "BOOZE/TEQUILA",
+                "points": 22
+            },
+            {
+                "answer": "EGGS",
+                "points": 7
+            },
+            {
+                "answer": "CANDY/EDIBLE UNDIES",
+                "points": 18
+            },
+            {
+                "answer": "PACK OF TROJANS",
+                "points": 4
+            },
+            {
+                "answer": "MONEY",
+                "points": 16
+            },
+            {
+                "answer": "RABBIT VIBRATOR/TOY",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something you might be willing to fake your own death to get out of.",
+        "survey_score": 75,
+        "answers": [
+            {
+                "answer": "JAIL/PRISON",
+                "points": 24
+            },
+            {
+                "answer": "BEING KILLED",
+                "points": 6
+            },
+            {
+                "answer": "DEBT/BILLS/TAXES",
+                "points": 23
+            },
+            {
+                "answer": "PUBLIC SPEECH",
+                "points": 4
+            },
+            {
+                "answer": "MARRIAGE/RELA'SHIP",
+                "points": 11
+            },
+            {
+                "answer": "JURY DUTY",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: A woman might say bald men are more what?",
+        "survey_score": 74,
+        "answers": [
+            {
+                "answer": "SEXY/ATTRACTIVE",
+                "points": 53
+            },
+            {
+                "answer": "LOVING/ROMANTIC",
+                "points": 3
+            },
+            {
+                "answer": "FUN/EXCITING",
+                "points": 6
+            },
+            {
+                "answer": "CARING/KIND",
+                "points": 3
+            },
+            {
+                "answer": "SHINY",
+                "points": 5
+            },
+            {
+                "answer": "MATURE/EXPERIENCED",
+                "points": 4
+            }
+        ]
+    },
+    {
+        "question": "Name something an insecure man might find on the beach to stick in his Speedo.",
+        "survey_score": 74,
+        "answers": [
+            {
+                "answer": "SHELL/A CLAM",
+                "points": 32
+            },
+            {
+                "answer": "TOWEL/WASHCLOTH",
+                "points": 5
+            },
+            {
+                "answer": "DRIFTWOOD/STICK",
+                "points": 16
+            },
+            {
+                "answer": "EMPTY BOTTLE",
+                "points": 4
+            },
+            {
+                "answer": "ROCK",
+                "points": 9
+            },
+            {
+                "answer": "BANANA",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name a sexy dance you'd be surprised to see your grandparents doing.",
+        "survey_score": 74,
+        "answers": [
+            {
+                "answer": "TANGO",
+                "points": 25
+            },
+            {
+                "answer": "THE TWIST",
+                "points": 7
+            },
+            {
+                "answer": "TWERKING",
+                "points": 14
+            },
+            {
+                "answer": "RUMBA",
+                "points": 5
+            },
+            {
+                "answer": "SALSA",
+                "points": 13
+            },
+            {
+                "answer": "LAMBADA",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Name a famous horse that a well-endowed male stripper might call himself.",
+        "survey_score": 72,
+        "answers": [
+            {
+                "answer": "MISTER ED",
+                "points": 19
+            },
+            {
+                "answer": "BLACK STALLION",
+                "points": 10
+            },
+            {
+                "answer": "SEABISCUIT",
+                "points": 15
+            },
+            {
+                "answer": "TRIGGER",
+                "points": 5
+            },
+            {
+                "answer": "SECRETARIAT",
+                "points": 13
+            },
+            {
+                "answer": "BLACK BEAUTY",
+                "points": 10
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Grandma shocked grandpa by saying she wants a what?",
+        "survey_score": 72,
+        "answers": [
+            {
+                "answer": "BABY",
+                "points": 17
+            },
+            {
+                "answer": "NEW CAR/HOT ROD",
+                "points": 8
+            },
+            {
+                "answer": "BOOB JOB/SURGERY",
+                "points": 15
+            },
+            {
+                "answer": "VIBRATOR/TOY",
+                "points": 8
+            },
+            {
+                "answer": "DIVORCE",
+                "points": 13
+            },
+            {
+                "answer": "NEW MATE/18-YR-OLD",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "Name a breakfast cereal that describes you in the bedroom.",
+        "survey_score": 71,
+        "answers": [
+            {
+                "answer": "LUCKY CHARMS",
+                "points": 22
+            },
+            {
+                "answer": "CHEERIOS/HONEY NUT",
+                "points": 8
+            },
+            {
+                "answer": "TRIX",
+                "points": 15
+            },
+            {
+                "answer": "FROSTED FLAKES",
+                "points": 6
+            },
+            {
+                "answer": "FROOT LOOPS",
+                "points": 11
+            },
+            {
+                "answer": "RICE KRISPIES",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name something you hate but you're stuck with it.",
+        "survey_score": 70,
+        "answers": [
+            {
+                "answer": "MY BOD/LOOKS/HAIR",
+                "points": 32
+            },
+            {
+                "answer": "RELATIVES/IN-LAWS",
+                "points": 6
+            },
+            {
+                "answer": "MY JOB",
+                "points": 13
+            },
+            {
+                "answer": "MY NAME",
+                "points": 6
+            },
+            {
+                "answer": "BILLS/DEBT",
+                "points": 7
+            },
+            {
+                "answer": "MY AWFUL SPOUSE",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name something grandma wears to bed that only grandpa would think is sexy.",
+        "survey_score": 70,
+        "answers": [
+            {
+                "answer": "FLANNEL/GOWN/PJS",
+                "points": 27
+            },
+            {
+                "answer": "NADA!",
+                "points": 6
+            },
+            {
+                "answer": "FALSE TEETH",
+                "points": 17
+            },
+            {
+                "answer": "NIGHTCAP/BONNET",
+                "points": 5
+            },
+            {
+                "answer": "PANTIES/BLOOMERS",
+                "points": 8
+            },
+            {
+                "answer": "SOCKS/SUPPORT HOSE",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: Never ever have I what?",
+        "survey_score": 70,
+        "answers": [
+            {
+                "answer": "GONE SKYDIVING",
+                "points": 25
+            },
+            {
+                "answer": "SURFED",
+                "points": 7
+            },
+            {
+                "answer": "USED DRUGS",
+                "points": 11
+            },
+            {
+                "answer": "DIED",
+                "points": 7
+            },
+            {
+                "answer": "KILLED ANYONE...YET",
+                "points": 11
+            },
+            {
+                "answer": "TRAVELED/ON CRUISE",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Making love is like dancing. So what kind of dance reflects your lovemaking style?",
+        "survey_score": 68,
+        "answers": [
+            {
+                "answer": "SLOW DANCE",
+                "points": 20
+            },
+            {
+                "answer": "RUMBA",
+                "points": 7
+            },
+            {
+                "answer": "TANGO",
+                "points": 15
+            },
+            {
+                "answer": "CHA-CHA",
+                "points": 7
+            },
+            {
+                "answer": "WALTZ",
+                "points": 11
+            },
+            {
+                "answer": "SALSA",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Name an \"S\" word that describes your very first romantic kiss.",
+        "survey_score": 67,
+        "answers": [
+            {
+                "answer": "SLOPPY",
+                "points": 26
+            },
+            {
+                "answer": "SOFT",
+                "points": 4
+            },
+            {
+                "answer": "SWEET",
+                "points": 22
+            },
+            {
+                "answer": "SLOW",
+                "points": 4
+            },
+            {
+                "answer": "SEXY/SEXUAL",
+                "points": 6
+            },
+            {
+                "answer": "SENSUAL",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: \"Oh no,\" said the nudist, \"I just sat on a\" what?",
+        "survey_score": 67,
+        "answers": [
+            {
+                "answer": "NAIL/TACK/PIN",
+                "points": 25
+            },
+            {
+                "answer": "PINECONE",
+                "points": 6
+            },
+            {
+                "answer": "CACTUS/THORN",
+                "points": 16
+            },
+            {
+                "answer": "WANKER",
+                "points": 5
+            },
+            {
+                "answer": "BEE/BUG",
+                "points": 9
+            },
+            {
+                "answer": "STICK",
+                "points": 6
+            }
+        ]
+    },
+    {
+        "question": "Name a game you would never play with Captain Hook.",
+        "survey_score": 66,
+        "answers": [
+            {
+                "answer": "TAG/MARCO POLO",
+                "points": 18
+            },
+            {
+                "answer": "WRESTLE/ARM WRESTLE",
+                "points": 5
+            },
+            {
+                "answer": "CARDS/SLAPJACK",
+                "points": 16
+            },
+            {
+                "answer": "VOLLEYBALL",
+                "points": 4
+            },
+            {
+                "answer": "PAT-A-CAKE",
+                "points": 12
+            },
+            {
+                "answer": "TWISTER",
+                "points": 11
+            }
+        ]
+    },
+    {
+        "question": "Name a talk show host you'd vote for for president.",
+        "survey_score": 64,
+        "answers": [
+            {
+                "answer": "ELLEN DEGENERES",
+                "points": 19
+            },
+            {
+                "answer": "STEVEN COLBERT",
+                "points": 7
+            },
+            {
+                "answer": "OPRAH WINFREY",
+                "points": 13
+            },
+            {
+                "answer": "JIMMY FALLON",
+                "points": 6
+            },
+            {
+                "answer": "STEVE HARVEY",
+                "points": 11
+            },
+            {
+                "answer": "JON STEWART",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "Tell me a cocktail that reminds you of your love life.",
+        "survey_score": 62,
+        "answers": [
+            {
+                "answer": "SEX ON THE BEACH",
+                "points": 29
+            },
+            {
+                "answer": "BLOODY MARY",
+                "points": 4
+            },
+            {
+                "answer": "MARTINI/DRY/DIRTY",
+                "points": 11
+            },
+            {
+                "answer": "TEQUILA/SUNRISE",
+                "points": 4
+            },
+            {
+                "answer": "MARGARITA",
+                "points": 9
+            },
+            {
+                "answer": "SCREWDRIVER",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name an occupation you think is full of men who cheat on their wives.",
+        "survey_score": 61,
+        "answers": [
+            {
+                "answer": "ATHLETE",
+                "points": 16
+            },
+            {
+                "answer": "ACTOR",
+                "points": 6
+            },
+            {
+                "answer": "SALESMAN",
+                "points": 14
+            },
+            {
+                "answer": "MALE STRIPPER",
+                "points": 6
+            },
+            {
+                "answer": "POLITICIAN",
+                "points": 10
+            },
+            {
+                "answer": "LAWYER",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Fill in the blank: When the Colonel ran out of chicken, he started making Kentucky Fried what?",
+        "survey_score": 60,
+        "answers": [
+            {
+                "answer": "TURKEY",
+                "points": 17
+            },
+            {
+                "answer": "POTATO",
+                "points": 6
+            },
+            {
+                "answer": "BEEF/STEAK/BURGER",
+                "points": 16
+            },
+            {
+                "answer": "FISH",
+                "points": 6
+            },
+            {
+                "answer": "PORK/BACON",
+                "points": 8
+            },
+            {
+                "answer": "RAT/MOUSE",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name a job where you'd be bending over a lot.",
+        "survey_score": 60,
+        "answers": [
+            {
+                "answer": "CONSTRUCT'N/BUILDER",
+                "points": 16
+            },
+            {
+                "answer": "FARMER",
+                "points": 7
+            },
+            {
+                "answer": "GARDENER/LANDSCAPER",
+                "points": 11
+            },
+            {
+                "answer": "HOUSEKEEPER",
+                "points": 7
+            },
+            {
+                "answer": "GARBAGE MAN",
+                "points": 10
+            },
+            {
+                "answer": "PLUMBER",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Give me the title of a scary movie people consider to be a classic.",
+        "survey_score": 58,
+        "answers": [
+            {
+                "answer": "THE EXORCIST",
+                "points": 21
+            },
+            {
+                "answer": "FRIDAY THE 13TH",
+                "points": 5
+            },
+            {
+                "answer": "PSYCHO",
+                "points": 14
+            },
+            {
+                "answer": "FRANKENSTEIN",
+                "points": 5
+            },
+            {
+                "answer": "HALLOWEEN",
+                "points": 8
+            },
+            {
+                "answer": "DRACULA",
+                "points": 5
+            }
+        ]
+    },
+    {
+        "question": "Name something you have two of that will never be exactly alike.",
+        "survey_score": 58,
+        "answers": [
+            {
+                "answer": "FEET",
+                "points": 15
+            },
+            {
+                "answer": "EYES",
+                "points": 6
+            },
+            {
+                "answer": "NADS/LOVE SPUDS",
+                "points": 14
+            },
+            {
+                "answer": "KIDS",
+                "points": 6
+            },
+            {
+                "answer": "HANDS/FINGERS",
+                "points": 10
+            },
+            {
+                "answer": "EARS",
+                "points": 7
+            }
+        ]
+    },
+    {
+        "question": "Name an animal you wouldn't want your lover to compare you to.",
+        "survey_score": 56,
+        "answers": [
+            {
+                "answer": "PIG/HOG",
+                "points": 13
+            },
+            {
+                "answer": "APE/MONKEY",
+                "points": 8
+            },
+            {
+                "answer": "COW",
+                "points": 10
+            },
+            {
+                "answer": "DONKEY/JACKASS",
+                "points": 7
+            },
+            {
+                "answer": "SKUNK",
+                "points": 9
+            },
+            {
+                "answer": "DOG/CHIHUAHUA",
+                "points": 9
+            }
+        ]
+    },
+    {
+        "question": "Name an animal that's all brawn and no brains.",
+        "survey_score": 54,
+        "answers": [
+            {
+                "answer": "BEAR",
+                "points": 16
+            },
+            {
+                "answer": "ELEPHANT",
+                "points": 6
+            },
+            {
+                "answer": "RHINOCEROS",
+                "points": 10
+            },
+            {
+                "answer": "MEN",
+                "points": 5
+            },
+            {
+                "answer": "DOG",
+                "points": 9
+            },
+            {
+                "answer": "BULL",
+                "points": 8
+            }
+        ]
+    },
+    {
+        "question": "If a man calls his wife's bottom Good & Plenty, what candy does she call his package?",
+        "survey_score": 54,
+        "answers": [
+            {
+                "answer": "MR. GOODBAR",
+                "points": 11
+            },
+            {
+                "answer": "SNICKERS",
+                "points": 7
+            },
+            {
+                "answer": "TOOTSIE ROLL",
+                "points": 10
+            },
+            {
+                "answer": "PAYDAY",
+                "points": 7
+            },
+            {
+                "answer": "TWIZZLERS/LICORICE",
+                "points": 10
+            },
+            {
+                "answer": "BABY RUTH",
+                "points": 9
+            }
+        ]
+    }
+]
