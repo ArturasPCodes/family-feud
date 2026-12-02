@@ -3,14 +3,16 @@ import { networkInterfaces } from "node:os";
 import { timingSafeEqual } from "node:crypto";
 import { WebSocket, WebSocketServer, type RawData } from "ws";
 import type { ClientMessage, HostSnapshot, SavedGameSummary, ServerMessage } from "../src/game/protocol";
-import type { AnswerCountFilter, RoundMultiplier } from "../src/game/types";
+import { isThemeId, type AnswerCountFilter, type RoundMultiplier, type ThemeId } from "../src/game/types";
 import { GameSession } from "./game-session";
 import {
   archiveGame,
   listArchivedGames,
   loadArchivedGame,
   loadSavedGame,
+  loadTheme,
   saveGame,
+  saveTheme,
 } from "./game-store";
 import { getOrCreateHostToken } from "./host-token";
 import { loadQuestionBank } from "./question-bank";
@@ -22,6 +24,7 @@ const hostTokenBytes = Buffer.from(hostToken);
 const savedGame = loadSavedGame();
 const questionBank = loadQuestionBank();
 let session = new GameSession(questionBank, 8, savedGame?.game);
+let currentTheme: ThemeId = loadTheme();
 const undoHistory = new UndoHistory(savedGame?.undoHistory);
 undoHistory.getAll().forEach((previousGame) => new GameSession(questionBank, 8, previousGame));
 let previousGames: SavedGameSummary[] = listArchivedGames();
@@ -83,6 +86,8 @@ function parseClientMessage(data: RawData): ClientMessage | undefined {
       return isRoundMultiplier(value.multiplier)
         ? { type: value.type, multiplier: value.multiplier }
         : undefined;
+    case "set-theme":
+      return isThemeId(value.theme) ? { type: value.type, theme: value.theme } : undefined;
     case "set-answer-count-filter":
       return isAnswerCountFilter(value.answerCount)
         ? { type: value.type, answerCount: value.answerCount }
@@ -97,7 +102,11 @@ function parseClientMessage(data: RawData): ClientMessage | undefined {
 }
 
 function getHostSnapshot(): HostSnapshot {
-  return session.getHostSnapshot(previousGames, undoHistory.canUndo);
+  return session.getHostSnapshot(previousGames, undoHistory.canUndo, currentTheme);
+}
+
+function getBoardSnapshot() {
+  return session.getBoardSnapshot(currentTheme);
 }
 
 function send(socket: WebSocket, message: ServerMessage): void {
@@ -115,7 +124,7 @@ function sendError(
 }
 
 function broadcastSnapshots(): void {
-  const boardSnapshot = session.getBoardSnapshot();
+  const boardSnapshot = getBoardSnapshot();
   const hostSnapshot = getHostSnapshot();
 
   for (const connection of connections) {
@@ -141,7 +150,7 @@ function handleMessage(connection: ClientConnection, message: ClientMessage): vo
 
     if (message.type === "join-board") {
       connection.role = "board";
-      send(connection.socket, { type: "board-snapshot", snapshot: session.getBoardSnapshot() });
+      send(connection.socket, { type: "board-snapshot", snapshot: getBoardSnapshot() });
       return;
     }
 
@@ -158,6 +167,19 @@ function handleMessage(connection: ClientConnection, message: ClientMessage): vo
 
   if (connection.role !== "host") {
     sendError(connection.socket, "forbidden", "Only the host can change the game.");
+    return;
+  }
+
+  if (message.type === "set-theme") {
+    try {
+      saveTheme(message.theme);
+      currentTheme = message.theme;
+      broadcastSnapshots();
+    } catch (error) {
+      const errorMessage = error instanceof Error ? error.message : "The theme could not be saved.";
+      console.error("Unable to save the selected theme:", error);
+      sendError(connection.socket, "invalid-message", errorMessage);
+    }
     return;
   }
 

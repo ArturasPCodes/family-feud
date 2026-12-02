@@ -38,6 +38,7 @@ const answerCountButtons = Array.from(
 );
 const previousGameSelect = getRequiredElement<HTMLSelectElement>("#previous-game-select");
 const loadSavedGameButton = getRequiredElement<HTMLButtonElement>("#load-saved-game");
+const themeSelect = getRequiredElement<HTMLSelectElement>("#theme-select");
 const questionPoolStatus = getRequiredElement<HTMLElement>("#question-pool-status");
 const strikeButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-miss-level]"));
 const hostControls = Array.from(
@@ -111,6 +112,8 @@ export function renderHost(snapshot: HostSnapshot | undefined, connected: boolea
   }
 
   questionHeading.textContent = snapshot.board.round.question;
+  document.documentElement.dataset.theme = snapshot.board.theme;
+  themeSelect.value = snapshot.board.theme;
   roundNumber.textContent = `ROUND ${String(snapshot.board.round.number).padStart(2, "0")}`;
   roundCategory.textContent = snapshot.board.round.category;
   multiplierValue.value = `${snapshot.board.roundMultiplier}x`;

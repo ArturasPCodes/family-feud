@@ -3,6 +3,12 @@ import { sampleRound } from "./data/sample-round";
 import { GameSession } from "./game-session";
 
 describe("game session snapshots", () => {
+  it("includes the selected theme in public board snapshots", () => {
+    const session = new GameSession(sampleRound, "any");
+
+    expect(session.getBoardSnapshot("neon-arcade").theme).toBe("neon-arcade");
+  });
+
   it("keeps unrevealed answers out of the public board snapshot", () => {
     const session = new GameSession(sampleRound, "any");
     const publicSnapshot = JSON.stringify(session.getBoardSnapshot());

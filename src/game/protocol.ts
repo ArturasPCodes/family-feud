@@ -1,4 +1,4 @@
-import type { AnswerCountFilter, RoundMultiplier, TeamIndex } from "./types";
+import type { AnswerCountFilter, RoundMultiplier, TeamIndex, ThemeId } from "./types";
 
 export interface RevealedAnswer {
   index: number;
@@ -7,6 +7,7 @@ export interface RevealedAnswer {
 }
 
 export interface BoardSnapshot {
+  theme: ThemeId;
   round: {
     number: number;
     category: string;
@@ -46,6 +47,7 @@ export type ClientMessage =
   | { type: "award-points"; team: TeamIndex }
   | { type: "set-misses"; misses: number }
   | { type: "set-round-multiplier"; multiplier: RoundMultiplier }
+  | { type: "set-theme"; theme: ThemeId }
   | { type: "set-answer-count-filter"; answerCount: AnswerCountFilter }
   | { type: "set-team-name"; team: TeamIndex; name: string }
   | { type: "reset-round" }

@@ -1,4 +1,5 @@
 import type { ClientMessage, GameAction, ServerMessage } from "../game/protocol";
+import { isThemeId } from "../game/types";
 
 export type ConnectionStatus = "connecting" | "connected" | "disconnected" | "error";
 
@@ -35,6 +36,7 @@ function isBoardSnapshot(value: unknown): boolean {
   }
 
   return (
+    isThemeId(value.theme) &&
     typeof value.round.number === "number" &&
     typeof value.round.category === "string" &&
     typeof value.round.question === "string" &&

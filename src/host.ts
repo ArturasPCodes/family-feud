@@ -2,8 +2,10 @@ import "./styles.css";
 import "./host.css";
 import { GameSocket } from "./network/game-socket";
 import type { GameAction, HostSnapshot, ServerMessage } from "./game/protocol";
-import type { TeamIndex } from "./game/types";
+import { getSoundCues } from "./game/sound-cues";
+import { isThemeId, type TeamIndex } from "./game/types";
 import { setConnectionStatus } from "./ui/connection-status";
+import { GameSounds } from "./ui/game-sounds";
 import { clearConnectionError, renderHost, showConnectionError } from "./ui/render-host";
 
 function getRequiredElement<T extends HTMLElement>(selector: string): T {
@@ -34,13 +36,21 @@ const answerCountDots = getRequiredElement<HTMLDivElement>("#answer-count-dots")
 const previousGameSelect = getRequiredElement<HTMLSelectElement>("#previous-game-select");
 const loadSavedGameButton = getRequiredElement<HTMLButtonElement>("#load-saved-game");
 const newGameButton = getRequiredElement<HTMLButtonElement>("#new-game");
+const themeSelect = getRequiredElement<HTMLSelectElement>("#theme-select");
+const soundToggleButton = getRequiredElement<HTMLButtonElement>("#toggle-host-sound");
+const soundStatus = getRequiredElement<HTMLElement>("#host-sound-status");
 const strikeButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-miss-level]"));
+const gameSounds = new GameSounds();
 
 let snapshot: HostSnapshot | undefined;
 let connected = false;
 
 function render(): void {
   renderHost(snapshot, connected);
+  const enabled = gameSounds.isEnabled;
+  soundToggleButton.textContent = enabled ? "Sound on" : "Sound off";
+  soundToggleButton.setAttribute("aria-label", enabled ? "Turn host sounds off" : "Turn host sounds on");
+  soundToggleButton.setAttribute("aria-pressed", String(enabled));
 }
 
 function send(action: GameAction): void {
@@ -50,7 +60,11 @@ function send(action: GameAction): void {
 const connection = new GameSocket("host", token ?? undefined, {
   onMessage(message: ServerMessage) {
     if (message.type === "host-snapshot" || message.type === "host-update") {
+      const previousSnapshot = snapshot;
       snapshot = message.snapshot;
+      if (previousSnapshot && gameSounds.isEnabled) {
+        getSoundCues(previousSnapshot.board, snapshot.board).forEach((cue) => gameSounds.play(cue));
+      }
       connected = true;
       clearConnectionError();
       render();
@@ -179,6 +193,28 @@ answerCountDots.addEventListener("click", (event: MouseEvent) => {
 newGameButton.addEventListener("click", () => {
   if (window.confirm("Start a new game? The current game will be saved in Previous games.")) {
     send({ type: "new-game" });
+  }
+});
+
+themeSelect.addEventListener("change", () => {
+  if (!isThemeId(themeSelect.value)) {
+    throw new Error("The selected theme is not supported.");
+  }
+  send({ type: "set-theme", theme: themeSelect.value });
+});
+
+soundToggleButton.addEventListener("click", async () => {
+  soundStatus.textContent = "";
+  if (gameSounds.isEnabled) {
+    gameSounds.disable();
+    render();
+    return;
+  }
+  try {
+    await gameSounds.enable();
+    render();
+  } catch (error) {
+    soundStatus.textContent = error instanceof Error ? error.message : "Game sounds could not be enabled.";
   }
 });
 

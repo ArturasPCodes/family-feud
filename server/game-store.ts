@@ -9,12 +9,20 @@ import {
 } from "node:fs";
 import { homedir } from "node:os";
 import { basename, dirname, join } from "node:path";
-import type { AnswerCountFilter, RoundMultiplier, TeamIndex } from "../src/game/types";
+import {
+  DEFAULT_THEME,
+  isThemeId,
+  type AnswerCountFilter,
+  type RoundMultiplier,
+  type TeamIndex,
+  type ThemeId,
+} from "../src/game/types";
 import type { SavedGameSummary } from "../src/game/protocol";
 import type { SavedGameSession } from "./game-session";
 
 const defaultSavePath = join(homedir(), ".family-feud", "game-session.json");
 const defaultArchiveDirectory = join(homedir(), ".family-feud", "previous-games");
+const defaultThemePath = join(homedir(), ".family-feud", "theme.json");
 const MAX_ARCHIVED_GAMES = 10;
 export const MAX_UNDO_HISTORY = 20;
 
@@ -248,6 +256,37 @@ export function saveGame(
     { storageVersion: 2, game: savedGame, undoHistory },
     "game",
   );
+}
+
+export function loadTheme(filepath = defaultThemePath): ThemeId {
+  let contents: string;
+  try {
+    contents = readFileSync(filepath, "utf8");
+  } catch (error) {
+    if (hasErrorCode(error, "ENOENT")) {
+      return DEFAULT_THEME;
+    }
+    throw new Error(`Unable to read the saved theme at ${filepath}.`, { cause: error });
+  }
+
+  let value: unknown;
+  try {
+    value = JSON.parse(contents);
+  } catch (error) {
+    throw new Error(`The saved theme at ${filepath} is not valid JSON.`, { cause: error });
+  }
+
+  if (!isRecord(value) || !isThemeId(value.theme)) {
+    throw new TypeError(`The saved theme at ${filepath} contains an unsupported theme.`);
+  }
+  return value.theme;
+}
+
+export function saveTheme(theme: ThemeId, filepath = defaultThemePath): void {
+  if (!isThemeId(theme)) {
+    throw new RangeError("The selected theme is not supported.");
+  }
+  writeJsonAtomically(filepath, { theme }, "theme setting");
 }
 
 export function listArchivedGames(directory = defaultArchiveDirectory): SavedGameSummary[] {

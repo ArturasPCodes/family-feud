@@ -13,7 +13,7 @@
   border: 1px solid var(--panel-border);
   border-radius: 13px;
   padding: 18px;
-  background: linear-gradient(145deg, rgba(29, 40, 66, 0.96), rgba(23, 31, 52, 0.96));
+  background: linear-gradient(145deg, var(--surface-top), var(--surface-bottom));
 }
 
 .host-panel-heading {
@@ -68,7 +68,7 @@
   border: 1px solid rgba(138, 158, 200, 0.19);
   border-radius: 8px;
   padding: 7px 9px;
-  background: rgba(13, 22, 42, 0.58);
+  background: var(--row-bg);
   transition: opacity 150ms ease, border-color 150ms ease;
 }
 
@@ -100,18 +100,18 @@
 
 .host-reveal-button {
   min-height: 34px;
-  border: 1px solid rgba(255, 209, 121, 0.35);
+  border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
   border-radius: 6px;
   padding: 6px 9px;
-  background: rgba(255, 209, 121, 0.08);
-  color: #f8d99e;
+  background: color-mix(in srgb, var(--gold) 8%, transparent);
+  color: var(--gold);
   cursor: pointer;
   font-size: 10px;
   font-weight: 700;
 }
 
 .host-reveal-button:not(:disabled):hover {
-  background: rgba(255, 209, 121, 0.17);
+  background: color-mix(in srgb, var(--gold) 17%, transparent);
 }
 
 .host-reveal-button:disabled {
@@ -128,9 +128,9 @@
 }
 
 .host-answer-row.is-revealed .host-reveal-button:hover {
-  border-color: rgba(255, 132, 123, 0.65);
-  background: rgba(255, 132, 123, 0.14);
-  color: #ffaaa3;
+  border-color: color-mix(in srgb, var(--coral) 65%, transparent);
+  background: color-mix(in srgb, var(--coral) 14%, transparent);
+  color: var(--coral);
 }
 
 .host-waiting {
@@ -205,8 +205,35 @@
   border: 1px solid rgba(138, 158, 200, 0.3);
   border-radius: 7px;
   padding: 7px 9px;
-  background: #111a2e;
-  color: #f4f6fb;
+  background: var(--control-bg);
+  color: var(--text-primary);
+}
+
+.host-theme-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.host-theme-picker select {
+  min-height: 34px;
+  border: 1px solid var(--panel-border);
+  border-radius: 7px;
+  padding: 6px 9px;
+  background: var(--control-bg);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 11px;
+  letter-spacing: normal;
+}
+
+.host-theme-picker select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 
 .host-saved-games .next-round {
@@ -255,7 +282,35 @@
 }
 
 .host-misses .strike:hover {
-  border-color: rgba(255, 132, 123, 0.7);
+  border-color: color-mix(in srgb, var(--coral) 70%, transparent);
+}
+
+.host-sound-toggle {
+  width: 100%;
+  min-height: 38px;
+  margin-top: 12px;
+  border: 1px solid var(--panel-border);
+  border-radius: 7px;
+  padding: 8px 11px;
+  background: var(--control-bg);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.host-sound-toggle[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+  color: var(--gold);
+}
+
+.host-sound-toggle:not(:disabled):hover {
+  background: color-mix(in srgb, var(--gold) 10%, var(--control-bg));
+}
+
+.host-sound-toggle:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
 }
 
 .host-round-settings {
@@ -288,8 +343,8 @@
   place-items: center;
   border: 1px solid rgba(138, 158, 200, 0.3);
   border-radius: 7px;
-  background: #111a2e;
-  color: #f4f6fb;
+  background: var(--control-bg);
+  color: var(--text-primary);
 }
 
 .multiplier-step {
@@ -299,7 +354,7 @@
 }
 
 .multiplier-step:not(:disabled):hover {
-  border-color: rgba(255, 209, 121, 0.7);
+  border-color: color-mix(in srgb, var(--gold) 70%, transparent);
   color: var(--gold);
 }
 
@@ -328,7 +383,7 @@
   place-items: center;
   border: 1px solid rgba(138, 158, 200, 0.3);
   border-radius: 50%;
-  background: #111a2e;
+  background: var(--control-bg);
   color: #c4cce0;
   cursor: pointer;
   font-size: 12px;
@@ -338,7 +393,7 @@
 .answer-count-dot:hover,
 .answer-count-dot.is-selected {
   border-color: var(--gold);
-  background: rgba(255, 209, 121, 0.16);
+  background: color-mix(in srgb, var(--gold) 16%, transparent);
   color: var(--gold);
 }
 
@@ -408,6 +463,15 @@
 
   .host-shell .game-status {
     display: none;
+  }
+
+  .host-theme-picker > span,
+  .host-shell > .topbar > .board-label {
+    display: none;
+  }
+
+  .host-theme-picker select {
+    max-width: 120px;
   }
 
   .host-sidebar {

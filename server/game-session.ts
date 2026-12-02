@@ -13,7 +13,14 @@ import {
   type GameState,
 } from "../src/game/game-state";
 import type { BoardSnapshot, HostSnapshot, SavedGameSummary } from "../src/game/protocol";
-import type { AnswerCountFilter, Round, RoundMultiplier, TeamIndex } from "../src/game/types";
+import {
+  DEFAULT_THEME,
+  type AnswerCountFilter,
+  type Round,
+  type RoundMultiplier,
+  type TeamIndex,
+  type ThemeId,
+} from "../src/game/types";
 
 export interface SavedGameSession {
   version: 1;
@@ -184,7 +191,7 @@ export class GameSession {
     ).length;
   }
 
-  getBoardSnapshot(): BoardSnapshot {
+  getBoardSnapshot(theme: ThemeId = DEFAULT_THEME): BoardSnapshot {
     const revealedAnswers = [...this.state.revealedAnswerIndexes]
       .sort((left, right) => left - right)
       .map((index) => {
@@ -197,6 +204,7 @@ export class GameSession {
       });
 
     return {
+      theme,
       round: {
         number: this.round.number,
         category: this.round.category,
@@ -216,9 +224,10 @@ export class GameSession {
   getHostSnapshot(
     previousGames: readonly SavedGameSummary[] = [],
     canUndo = false,
+    theme: ThemeId = DEFAULT_THEME,
   ): HostSnapshot {
     return {
-      board: this.getBoardSnapshot(),
+      board: this.getBoardSnapshot(theme),
       remainingQuestions: this.getRemainingQuestionCount(),
       answerCountFilter: this.answerCountFilter,
       canUndo,

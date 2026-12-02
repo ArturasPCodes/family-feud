@@ -4,7 +4,12 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { sampleRound } from "./data/sample-round";
 import { GameSession } from "./game-session";
-import { loadSavedGame, saveGame } from "./game-store";
+import {
+  loadSavedGame,
+  loadTheme,
+  saveGame,
+  saveTheme,
+} from "./game-store";
 
 describe("saved game store", () => {
   const directories: string[] = [];
@@ -54,4 +59,23 @@ describe("saved game store", () => {
 
     expect(() => loadSavedGame(filepath)).toThrow("not valid JSON");
   });
+
+  it("uses the default theme until a selection is saved", () => {
+    expect(loadTheme(createSavePath())).toBe("midnight");
+  });
+
+  it("persists a selected theme", () => {
+    const filepath = createSavePath();
+    saveTheme("classic-show", filepath);
+
+    expect(loadTheme(filepath)).toBe("classic-show");
+  });
+
+  it("rejects unsupported saved themes", () => {
+    const filepath = createSavePath();
+    writeFileSync(filepath, JSON.stringify({ theme: "unknown" }));
+
+    expect(() => loadTheme(filepath)).toThrow("unsupported theme");
+  });
+
 });

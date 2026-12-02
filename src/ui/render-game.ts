@@ -60,6 +60,7 @@ function createAnswerCard(index: number, answer: BoardSnapshot["revealedAnswers"
 }
 
 export function renderGame(snapshot: BoardSnapshot): void {
+  document.documentElement.dataset.theme = snapshot.theme;
   const revealedByIndex = new Map(
     snapshot.revealedAnswers.map((answer) => [answer.index, answer] as const),
   );
